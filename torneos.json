@@ -109,18 +109,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Campeonato Individual Segunda Zaragoza 2026",
-        "ciudad": "Junta de Miralbueno. Plaza de la rosa s/n, Zaragoza",
-        "fechaini": "27-09-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "",
-        "ritmo": "90'+30''",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1502023.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "Lakuabizkarra Xake 26/27",
         "ciudad": "Vitoria",
         "fechaini": "02-10-2026",
@@ -130,42 +118,6 @@
         "lat": 42.8505845,
         "lon": -2.66145,
         "link": "https://chess-results.com/tnr1507227.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Campeonato Individual Preferente Zaragoza 2026",
-        "ciudad": "Zaragoza",
-        "fechaini": "04-10-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "",
-        "ritmo": "90' + 30''",
-        "lat": 41.6915847,
-        "lon": -0.9101268,
-        "link": "https://chess-results.com/tnr1503482.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Campeonato Individual Primera Zaragoza 2026",
-        "ciudad": "calle Lagasca nº 21 bajos de Zaragoza",
-        "fechaini": "04-10-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "Federacion Aragonesa De Ajedrez",
-        "ritmo": "90 min + 30 seg",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1507690.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Torneo de Promoción Zaragoza 2026",
-        "ciudad": "Calle Felix Ruiz Sánchez, 12 Zaragoza",
-        "fechaini": "04-10-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "Federación Aragonesa de Ajedrez",
-        "ritmo": "60 min + 30 seg/jug",
-        "lat": 41.667948,
-        "lon": -0.822276,
-        "link": "https://chess-results.com/tnr1507363.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -274,18 +226,6 @@
         "lat": 40.7399963,
         "lon": -2.50593,
         "link": "https://info64.org/v-liga-gambito-de-guada-grupo-b"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Copa de Sevilla por Equipos 2026",
-        "ciudad": "Sevilla",
-        "fechaini": "12-10-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "Delegacion Sevillana de Ajedrez",
-        "ritmo": "90´+30´´",
-        "lat": 37.3886303,
-        "lon": -5.9953403,
-        "link": "https://chess-results.com/tnr1493446.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -505,18 +445,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Copa Infantil por equipos Sevilla 2026",
-        "ciudad": "Sevilla",
-        "fechaini": "02-11-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "Delegacion sevillana de ajedrez",
-        "ritmo": "40´+10´´",
-        "lat": 37.3886303,
-        "lon": -5.9953403,
-        "link": "https://chess-results.com/tnr1493449.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "Torneo Social Club de Ajedrez Los Carteros 2026",
         "ciudad": "Centro Cívico Los Carteros. Avenida Pino Montano, 31. 41015 Sevilla",
         "fechaini": "03-11-2026",
@@ -645,7 +573,7 @@
         "ritmo": "60+30",
         "lat": 36.7468565,
         "lon": -3.8790164,
-        "link": "https://chess-results.com/tnr1545350.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1535887.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -657,19 +585,7 @@
         "ritmo": "60+30",
         "lat": 36.7468565,
         "lon": -3.8790164,
-        "link": "https://chess-results.com/tnr1535887.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "XX TORNEO LOCAL NERJA 26 27 GRUPO A",
-        "ciudad": "",
-        "fechaini": "11-11-2026",
-        "fechafin": "20-03-2027",
-        "organizador": "CLUB DE AJEDREZ BALCÓN DE EUROPA",
-        "ritmo": "60+30",
-        "lat": 39.3260685,
-        "lon": -4.8379791,
-        "link": "https://chess-results.com/tnr1535901.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1545350.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -682,6 +598,18 @@
         "lat": 39.3260685,
         "lon": -4.8379791,
         "link": "https://chess-results.com/tnr1545352.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "XX TORNEO LOCAL NERJA 26 27 GRUPO A",
+        "ciudad": "",
+        "fechaini": "11-11-2026",
+        "fechafin": "20-03-2027",
+        "organizador": "CLUB DE AJEDREZ BALCÓN DE EUROPA",
+        "ritmo": "60+30",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1535901.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1294,54 +1222,6 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1404735.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "CABALLOS  LOCOS",
-        "ciudad": "ZARAGOZA.  CAFETERIA DRUNK.  C/ Emilio Castelar, 18 (Barrio de San José)",
-        "fechaini": "29-11-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "",
-        "ritmo": "5´ FINISH",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1539168.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "I TORNEO DE AJEDREZ RESTAURANTE CUEVAS ROMANAS 202",
-        "ciudad": "Restaurante Cuevas Romanas  Urb. La Colina C/ Las Cuevas s/n",
-        "fechaini": "29-11-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "CLUB FUENSANTA DE AJEDREZ",
-        "ritmo": "8 MINUTOS + 3 SEGUNDOS",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1536212.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "I Torneo Escolar Sub 12 MOTILLA Alzira - Zona La R",
-        "ciudad": "Club Ajedrez Alzira; Carrer Pere Morell, 6; 46600 Alzira (Valencia)",
-        "fechaini": "29-11-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "FACV- Club Ajedrez Motilla Alzira",
-        "ritmo": "7 minutos + 3 segundos",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1540238.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "I Torneo Escolar Sub-16 MOTILLA Alzira - Zona La R",
-        "ciudad": "",
-        "fechaini": "29-11-2026",
-        "fechafin": "29-11-2026",
-        "organizador": "FACV-Club Ajedrez Motilla Alzira",
-        "ritmo": "7 minutos + 3 segundos",
-        "lat": 39.3260685,
-        "lon": -4.8379791,
-        "link": "https://chess-results.com/tnr1540270.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -3223,8 +3103,8 @@
         "fechafin": "20-12-2026",
         "organizador": "CLUB RUY LÓPEZ DE LUCENA",
         "ritmo": "8 MINUTOS + 3 SEGUNDOS POR JUGADA",
-        "lat": 37.4115904,
-        "lon": -4.4781042,
+        "lat": 37.4118985,
+        "lon": -4.4769995,
         "link": "https://chess-results.com/tnr1541555.aspx?lan=2"
     },
     {
@@ -3739,8 +3619,8 @@
         "fechafin": "30-12-2026",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "90 min + 30 sec per move from the first move",
-        "lat": 38.3915493,
-        "lon": -0.5208521,
+        "lat": 38.3889426,
+        "lon": -0.5176876,
         "link": "https://chess-results.com/tnr1418723.aspx?lan=2"
     },
     {
@@ -5047,8 +4927,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7892629,
-        "lon": 0.1683655,
+        "lat": 38.7891991,
+        "lon": 0.1683179,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
