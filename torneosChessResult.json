@@ -7,8 +7,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7892629,
-        "lon": 0.1683655,
+        "lat": 38.7891991,
+        "lon": 0.1683179,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
@@ -481,6 +481,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "I OPEN INFANTIL TRAIGUERA - 1/4 CIRCUITO BASE FACV",
+        "ciudad": "Espai Sociocultural de Traiguera (Castellón)",
+        "fechaini": "31-12-2026",
+        "fechafin": "31-12-2026",
+        "organizador": "Federación de Ajedrez de la Comunidad Valenciana",
+        "ritmo": "7' + 3\"",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1556679.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "TORRES  DULCES",
         "ciudad": "ZARAGOZA.  ZARAGOZA CAMPING OCÉANO ATLÁNTICO",
         "fechaini": "31-12-2026",
@@ -655,8 +667,8 @@
         "fechafin": "30-12-2026",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "90 min + 30 sec per move from the first move",
-        "lat": 38.3915493,
-        "lon": -0.5208521,
+        "lat": 38.3889426,
+        "lon": -0.5176876,
         "link": "https://chess-results.com/tnr1418723.aspx?lan=2"
     },
     {
@@ -706,6 +718,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1546933.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "I Open de Ajedrez Escolar Centro comercial Abierto",
+        "ciudad": "Mercado Central de Abastos Plaza Doña Blanca, Jerez",
+        "fechaini": "22-12-2026",
+        "fechafin": "22-12-2026",
+        "organizador": "",
+        "ritmo": "7 MIN + 3 SEG",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1557354.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -925,7 +949,7 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Cto Alava Rapidas por Equipos 2026-2027",
+        "nombre": "Campeonato de semirrapidas de Euskadi - Fase Alava",
         "ciudad": "Vitoria - Gasteiz",
         "fechaini": "19-12-2026",
         "fechafin": "19-12-2026",
@@ -1045,6 +1069,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "XXVI Torneo de Navidad de Ajedrez",
+        "ciudad": "Alfaro",
+        "fechaini": "19-12-2026",
+        "fechafin": "19-12-2026",
+        "organizador": "Club Ajedrez Alfaro",
+        "ritmo": "10 minutos + 3 segundos por jugada",
+        "lat": 42.1785741,
+        "lon": -1.7492454,
+        "link": "https://chess-results.com/tnr1556892.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "XXXII Open de Navidad Escayola Estrada 2026",
         "ciudad": "Casa del Pueblo, C/Carmen Picazo 12, Chiclana de la Frontera",
         "fechaini": "19-12-2026",
@@ -1129,15 +1165,39 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "I OPEN INFANTIL TRAIGUERA - 1/4 CIRCUITO BASE FACV",
-        "ciudad": "Espai Sociocultural de Traiguera (Castellón)",
+        "nombre": "GIPUZKOAKO ESKOLARTEKO XAKE ZIRKUITUA 2026/2027 AS",
+        "ciudad": "Erribera Kulturgunea - Astigarraga",
         "fechaini": "13-12-2026",
         "fechafin": "13-12-2026",
-        "organizador": "Federación de Ajedrez de la Comunidad Valenciana",
-        "ritmo": "7' + 3\"",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1556679.aspx?lan=2"
+        "organizador": "FEDERACIÓN GIPUZKOANA AJEDREZ",
+        "ritmo": "10´+5\"",
+        "lat": 43.2790466,
+        "lon": -1.9524202,
+        "link": "https://chess-results.com/tnr1557358.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "GIPUZKOAKO ESKOLARTEKO XAKE ZIRKUITUA 2026/2027 AS",
+        "ciudad": "Erribera Kulturgunea - Astigarraga",
+        "fechaini": "13-12-2026",
+        "fechafin": "13-12-2026",
+        "organizador": "FEDERACIÓN GIPUZKOANA AJEDREZ",
+        "ritmo": "10´+5\"",
+        "lat": 43.2790466,
+        "lon": -1.9524202,
+        "link": "https://chess-results.com/tnr1557357.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "GIPUZKOAKO ESKOLARTEKO XAKE ZIRKUITUA 2026/2027 AS",
+        "ciudad": "Erribera Kulturgunea - Astigarraga",
+        "fechaini": "13-12-2026",
+        "fechafin": "13-12-2026",
+        "organizador": "FEDERACIÓN GIPUZKOANA AJEDREZ",
+        "ritmo": "10´+5\"",
+        "lat": 43.2790466,
+        "lon": -1.9524202,
+        "link": "https://chess-results.com/tnr1557360.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1334,13 +1394,13 @@
     {
         "origin": "chess-results",
         "nombre": "Campeonato Social 2026",
-        "ciudad": "Jose Maria",
+        "ciudad": "Caudete",
         "fechaini": "12-12-2026",
         "fechafin": "12-12-2026",
-        "organizador": "Jose Maria",
+        "organizador": "Club Ajedrez Caudete",
         "ritmo": "10'+3",
-        "lat": 42.8017848,
-        "lon": -1.0146084,
+        "lat": 39.5591102,
+        "lon": -1.2803019,
         "link": "https://chess-results.com/tnr1555648.aspx?lan=2"
     },
     {
@@ -1645,7 +1705,7 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Circuit Escacs Base: Algemesi",
+        "nombre": "Circuit Escacs Base: Algemesi Sub16",
         "ciudad": "C/ Sant Josep de Calasanz, 6; 46680 Algemesí",
         "fechaini": "05-12-2026",
         "fechafin": "05-12-2026",
@@ -1653,7 +1713,7 @@
         "ritmo": "7 minutos + 3 segundos",
         "lat": 40.4167,
         "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1551498.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1557161.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1705,6 +1765,30 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "Escolar Algemesi S12",
+        "ciudad": "C/ Sant Josep de Calasanz, 6; 46680 Algemesí",
+        "fechaini": "05-12-2026",
+        "fechafin": "05-12-2026",
+        "organizador": "FACV - Ajuntament d'Algemesí",
+        "ritmo": "7 minutos + 3 segundos",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1557171.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Escolar Algemesi S12",
+        "ciudad": "C/ Sant Josep de Calasanz, 6; 46680 Algemesí",
+        "fechaini": "05-12-2026",
+        "fechafin": "05-12-2026",
+        "organizador": "FACV - Ajuntament d'Algemesí",
+        "ritmo": "7 minutos + 3 segundos",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1551498.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "I Copa Internacional por Equipos Gran Hotel Bali",
         "ciudad": "Hotel Bali - Benidorm (Alicante - SPAIN)",
         "fechaini": "05-12-2026",
@@ -1737,7 +1821,7 @@
         "ritmo": "30' + 20''",
         "lat": 40.2435247,
         "lon": 0.2735106,
-        "link": "https://chess-results.com/tnr1555604.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1553647.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1749,7 +1833,7 @@
         "ritmo": "30' + 20''",
         "lat": 40.2435247,
         "lon": 0.2735106,
-        "link": "https://chess-results.com/tnr1553647.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1555604.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1873,30 +1957,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "CEIP TOMAS IGLESIAS",
-        "ciudad": "CEIP EL COLORADO",
-        "fechaini": "03-12-2026",
-        "fechafin": "03-12-2026",
-        "organizador": "CLUB DE AJEDREZ CONIL",
-        "ritmo": "8 + 3",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1556533.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "I TORNEO DE AJEDREZ INCLUSIVO – BIBLIOTECAS SEVILL",
-        "ciudad": "Biblioteca Felipe González Márquez C/ TORNEO S/N SEVILLA",
-        "fechaini": "03-12-2026",
-        "fechafin": "03-12-2026",
-        "organizador": "RED DE BIBLIOTECAS DE SEVILLA - AYUNTAMIENTO DE SEVILLA",
-        "ritmo": "8 MIN + 3 SG",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1516695.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "VII elllobregat Open Group A",
         "ciudad": "Sant Boi de Llobregat, Can Massallera. Carrer Mallorca 30. Sant Boi de Llobregat",
         "fechaini": "03-12-2026",
@@ -1906,30 +1966,6 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1429492.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "XVII Torneo Blitz Nocturno Gran Hotel Bali 2026-Gr",
-        "ciudad": "Hotel Bali - Benidorm (Alicante - SPAIN)",
-        "fechaini": "02-12-2026",
-        "fechafin": "03-12-2026",
-        "organizador": "AO Barona Boj, Luis (22239030)",
-        "ritmo": "3 minutes with 2 second increment from move 1",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1404736.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "XVII Torneo Blitz Nocturno Gran Hotel Bali 2026-Gr",
-        "ciudad": "Hotel Bali - Benidorm (Alicante - SPAIN)",
-        "fechaini": "02-12-2026",
-        "fechafin": "03-12-2026",
-        "organizador": "AO Barona Boj, Luis (22239030)",
-        "ritmo": "3 minutes with 2 second increment from move 1",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1404737.aspx?lan=2"
     },
     {
         "origin": "chess-results",
