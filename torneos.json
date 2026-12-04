@@ -1261,6 +1261,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "I Torneo de Rápidas de diciembre La Zubia 2026",
+        "ciudad": "La Zubia",
+        "fechaini": "04-12-2026",
+        "fechafin": "04-12-2026",
+        "organizador": "C. A. Villa de La Zubia",
+        "ritmo": "5'+2''",
+        "lat": 37.1206862,
+        "lon": -3.5850833,
+        "link": "https://chess-results.com/tnr1558239.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "II Open Internacional de Ajedrez Ciudad de Irun 20",
         "ciudad": "San Juan Arria Plaza, S/N, 20304 Irun",
         "fechaini": "04-12-2026",
@@ -1501,18 +1513,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Circuit Escacs Base: Algemesi Sub16",
-        "ciudad": "C/ Sant Josep de Calasanz, 6; 46680 Algemesí",
-        "fechaini": "05-12-2026",
-        "fechafin": "05-12-2026",
-        "organizador": "FACV - Ajuntament d'Algemesí",
-        "ritmo": "7 minutos + 3 segundos",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1557161.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "Copa por Equipos Gran Hotel Bali 2026- Sub 12",
         "ciudad": "Hotel Bali - Benidorm (Alicante - SPAIN)",
         "fechaini": "05-12-2026",
@@ -1561,7 +1561,7 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Escolar Algemesi S12",
+        "nombre": "Escolar Algemesi Sub12",
         "ciudad": "C/ Sant Josep de Calasanz, 6; 46680 Algemesí",
         "fechaini": "05-12-2026",
         "fechafin": "05-12-2026",
@@ -1573,7 +1573,7 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Escolar Algemesi S12",
+        "nombre": "Escolar Algemesi Sub16",
         "ciudad": "C/ Sant Josep de Calasanz, 6; 46680 Algemesí",
         "fechaini": "05-12-2026",
         "fechafin": "05-12-2026",
@@ -1581,7 +1581,7 @@
         "ritmo": "7 minutos + 3 segundos",
         "lat": 40.4167,
         "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1551498.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1557161.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1617,7 +1617,7 @@
         "ritmo": "30' + 20''",
         "lat": 40.2435247,
         "lon": 0.2735106,
-        "link": "https://chess-results.com/tnr1553647.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1555604.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1629,7 +1629,7 @@
         "ritmo": "30' + 20''",
         "lat": 40.2435247,
         "lon": 0.2735106,
-        "link": "https://chess-results.com/tnr1555604.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1553647.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -2254,6 +2254,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1540049.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "III ENAE Chess Open Sub-14 (Murcia)",
+        "ciudad": "",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "Club de Ajedrez Thader Chess y ENAE Business School",
+        "ritmo": "10' + 2\"",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1558213.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -3547,8 +3559,8 @@
         "fechafin": "20-12-2026",
         "organizador": "CLUB RUY LÓPEZ DE LUCENA",
         "ritmo": "8 MINUTOS + 3 SEGUNDOS POR JUGADA",
-        "lat": 37.4118985,
-        "lon": -4.4769995,
+        "lat": 37.4115904,
+        "lon": -4.4781042,
         "link": "https://chess-results.com/tnr1541555.aspx?lan=2"
     },
     {
@@ -4992,6 +5004,30 @@
         "link": "https://info64.org/iv-infantil-quel-verde-2027"
     },
     {
+        "origin": "chess-results",
+        "nombre": "V REUNIÓN DE AJEDREZ POR CENTROS ESCOLARES CIUDAD",
+        "ciudad": "",
+        "fechaini": "05-02-2027",
+        "fechafin": "05-02-2027",
+        "organizador": "Ayuntamiento de Jerez - Deportes",
+        "ritmo": "6 min + 3 seg.",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1557825.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "V REUNIÓN DE AJEDREZ POR CENTROS ESCOLARES CIUDAD",
+        "ciudad": "",
+        "fechaini": "05-02-2027",
+        "fechafin": "05-02-2027",
+        "organizador": "Ayuntamiento de Jerez - Deportes",
+        "ritmo": "6 min + 3 seg.",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1557826.aspx?lan=2"
+    },
+    {
         "origin": "info64",
         "nombre": "II Torneo Internacional de Ajedrez Ciudad de Pamplona - Pepe Leuza in Memoriam",
         "ciudad": "Hotel NH Iruña Park",
@@ -5134,6 +5170,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1462326.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "IV TORNEO DE AJEDREZ NAVIDEÑO VILLA DE GINES 2027",
+        "ciudad": "Casa del Mayor de Gines",
+        "fechaini": "03-03-2027",
+        "fechafin": "03-03-2027",
+        "organizador": "Club de Ajedrez Abgena Gines",
+        "ritmo": "8'+3\"",
+        "lat": 37.3878857,
+        "lon": -6.0785211,
+        "link": "https://chess-results.com/tnr1557880.aspx?lan=2"
     },
     {
         "origin": "info64",
