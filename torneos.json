@@ -1201,27 +1201,15 @@
     },
     {
         "origin": "info64",
-        "nombre": "CAMPEONATO PROVINCIAL ALMERIA 2026 Almeria B sub-2000",
-        "ciudad": "Zurgena",
+        "nombre": "V Torneo Lentas Xadrez Compostela Sub2400",
+        "ciudad": "Santiago de Compostela",
         "fechaini": "05-12-2026",
-        "fechafin": "06-12-2026",
+        "fechafin": "08-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 37.3421871,
-        "lon": -2.0393486,
-        "link": "https://info64.org/campeonato-provincial-almeria-2026-almeria-b-sub-2000"
-    },
-    {
-        "origin": "info64",
-        "nombre": "CAMPEONATO PROVINCIAL ALMERIA 2026 Almeria C sub-1700",
-        "ciudad": "Zurgena",
-        "fechaini": "05-12-2026",
-        "fechafin": "06-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3421871,
-        "lon": -2.0393486,
-        "link": "https://info64.org/campeonato-provincial-almeria-2026-almeria-c-sub-1700"
+        "lat": 42.9064576,
+        "lon": -8.5192983,
+        "link": "https://info64.org/v-torneo-lentas-xadrez-compostela-sub2400"
     },
     {
         "origin": "info64",
@@ -1234,18 +1222,6 @@
         "lat": 37.3421871,
         "lon": -2.0393486,
         "link": "https://info64.org/campeonato-provincial-almeria-2026-absoluto"
-    },
-    {
-        "origin": "info64",
-        "nombre": "V Torneo Lentas Xadrez Compostela Sub2400",
-        "ciudad": "Santiago de Compostela",
-        "fechaini": "05-12-2026",
-        "fechafin": "08-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 42.9064576,
-        "lon": -8.5192983,
-        "link": "https://info64.org/v-torneo-lentas-xadrez-compostela-sub2400"
     },
     {
         "origin": "info64",
@@ -1393,15 +1369,15 @@
     },
     {
         "origin": "info64",
-        "nombre": "64 Villalba Chess Day",
-        "ciudad": "Collado Villalba",
+        "nombre": "myTournament",
+        "ciudad": "myTown",
         "fechaini": "06-12-2026",
         "fechafin": "06-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 40.6483467,
-        "lon": -3.9819765,
-        "link": "https://info64.org/64-villalba-chess-day"
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/mytournament-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1"
     },
     {
         "origin": "info64",
@@ -1549,18 +1525,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "VIII Nadal Xiria Carballo",
-        "ciudad": "Carballo",
-        "fechaini": "08-12-2026",
-        "fechafin": "08-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.2086195,
-        "lon": -8.6668237,
-        "link": "https://info64.org/viii-nadal-xiria-carballo"
-    },
-    {
-        "origin": "info64",
         "nombre": "VI Memorial Juan Codina Escudero",
         "ciudad": "Zaragoza",
         "fechaini": "08-12-2026",
@@ -1570,6 +1534,18 @@
         "lat": 41.6915847,
         "lon": -0.9101268,
         "link": "https://info64.org/vi-memorial-juan-codina-escudero"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VIII Nadal Xiria Carballo",
+        "ciudad": "Carballo",
+        "fechaini": "08-12-2026",
+        "fechafin": "08-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.2086195,
+        "lon": -8.6668237,
+        "link": "https://info64.org/viii-nadal-xiria-carballo"
     },
     {
         "origin": "chess-results",
@@ -1609,18 +1585,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XXXIII Torneo Ajedrez Navidad Archidona",
-        "ciudad": "Archidona",
-        "fechaini": "11-12-2026",
-        "fechafin": "11-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.0945779,
-        "lon": -4.3906561,
-        "link": "https://info64.org/xxxiii-torneo-ajedrez-navidad-archidona"
-    },
-    {
-        "origin": "info64",
         "nombre": "III Abierto Internacional de Ajedrez Sub 2400 Ciudad de Utrera",
         "ciudad": "UTRERA",
         "fechaini": "11-12-2026",
@@ -1630,6 +1594,30 @@
         "lat": 37.1824646,
         "lon": -5.7817506,
         "link": "https://info64.org/iii-abierto-internacional-de-ajedrez-sub-2400-ciudad-de-utrera"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Circuito Nocturno Totem 2026 - V Torneo",
+        "ciudad": "Totem Cafe Gijon",
+        "fechaini": "11-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/circuito-nocturno-totem-2026-v-torneo"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XXXIII Torneo Ajedrez Navidad Archidona",
+        "ciudad": "Archidona",
+        "fechaini": "11-12-2026",
+        "fechafin": "11-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.0945779,
+        "lon": -4.3906561,
+        "link": "https://info64.org/xxxiii-torneo-ajedrez-navidad-archidona"
     },
     {
         "origin": "info64",
@@ -1645,15 +1633,63 @@
     },
     {
         "origin": "info64",
-        "nombre": "Circuito Nocturno Totem 2026 - V Torneo",
-        "ciudad": "Totem Cafe Gijon",
-        "fechaini": "11-12-2026",
+        "nombre": "XXXV Open Internacional Ciudad de Zafra",
+        "ciudad": "Zafra",
+        "fechaini": "12-12-2026",
         "fechafin": "12-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/circuito-nocturno-totem-2026-v-torneo"
+        "lat": 38.4253489,
+        "lon": -6.4193627,
+        "link": "https://info64.org/xxxv-open-internacional-ciudad-de-zafra"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XVI Torneo Interescolar de Ajedrez Tomelloso",
+        "ciudad": "Tomelloso",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.1585549,
+        "lon": -3.0214851,
+        "link": "https://info64.org/xvi-torneo-interescolar-de-ajedrez-tomelloso"
+    },
+    {
+        "origin": "info64",
+        "nombre": "I OPEN DE AJEDREZ ALHAURIN DE LA TORRE Fomento del Ajedrez Deportivo",
+        "ciudad": "Alhaurin de la Torre",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 36.6627542,
+        "lon": -4.562753,
+        "link": "https://info64.org/i-open-de-ajedrez-alhaurin-de-la-torre"
+    },
+    {
+        "origin": "info64",
+        "nombre": "X Torneo benéfico en apoyo de ASPANOA",
+        "ciudad": "Zaragoza",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 41.6915847,
+        "lon": -0.9101268,
+        "link": "https://info64.org/x-torneo-benefico-en-apoyo-de-aspanoa"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II Torneo Navideño de Ajedrez",
+        "ciudad": "Villarrubia de los Ojos",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.2181465,
+        "lon": -3.6070212,
+        "link": "https://info64.org/ii-torneo-navideno-de-ajedrez"
     },
     {
         "origin": "info64",
@@ -1693,18 +1729,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XXXV Open Internacional Ciudad de Zafra",
-        "ciudad": "Zafra",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.4253489,
-        "lon": -6.4193627,
-        "link": "https://info64.org/xxxv-open-internacional-ciudad-de-zafra"
-    },
-    {
-        "origin": "info64",
         "nombre": "Campeonato Autonomico por Equipos Relampago 2026 Open",
         "ciudad": "Canals",
         "fechaini": "12-12-2026",
@@ -1717,18 +1741,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "I OPEN DE AJEDREZ ALHAURIN DE LA TORRE Fomento del Ajedrez Deportivo",
-        "ciudad": "Alhaurin de la Torre",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 36.6627542,
-        "lon": -4.562753,
-        "link": "https://info64.org/i-open-de-ajedrez-alhaurin-de-la-torre"
-    },
-    {
-        "origin": "info64",
         "nombre": "VII Ciudad de Coruña",
         "ciudad": "A Coruña",
         "fechaini": "12-12-2026",
@@ -1738,18 +1750,6 @@
         "lat": 43.3454621,
         "lon": -8.4138519,
         "link": "https://info64.org/vii-ciudad-de-coruna"
-    },
-    {
-        "origin": "info64",
-        "nombre": "II Torneo Navideño de Ajedrez",
-        "ciudad": "Villarrubia de los Ojos",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.2181465,
-        "lon": -3.6070212,
-        "link": "https://info64.org/ii-torneo-navideno-de-ajedrez"
     },
     {
         "origin": "info64",
@@ -1825,18 +1825,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XVI Torneo Interescolar de Ajedrez Tomelloso",
-        "ciudad": "Tomelloso",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.1585549,
-        "lon": -3.0214851,
-        "link": "https://info64.org/xvi-torneo-interescolar-de-ajedrez-tomelloso"
-    },
-    {
-        "origin": "info64",
         "nombre": "deporte base-fase previa 2027",
         "ciudad": "Almansa",
         "fechaini": "12-12-2026",
@@ -1894,18 +1882,6 @@
         "lat": 40.06967,
         "lon": -3.7411508,
         "link": "https://info64.org/xxii-t-navidad-sub8"
-    },
-    {
-        "origin": "info64",
-        "nombre": "X Torneo benéfico en apoyo de ASPANOA",
-        "ciudad": "Zaragoza",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 41.6915847,
-        "lon": -0.9101268,
-        "link": "https://info64.org/x-torneo-benefico-en-apoyo-de-aspanoa"
     },
     {
         "origin": "info64",
@@ -2233,30 +2209,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "TORNEO NAVIDAD CASINO PRIMITIVO JAEN 2026",
-        "ciudad": "C/ Maestra 16, Jaen",
-        "fechaini": "13-12-2026",
-        "fechafin": "13-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.7662789,
-        "lon": -3.7915838,
-        "link": "https://info64.org/torneo-navidad-casino-primitivo-jaen-2026"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XIV Open de Ajedrez NAVIDAD 2026 HUÉRCAL DE ALMERÍA",
-        "ciudad": "Huércal de Almería, Teatro Mul",
-        "fechaini": "13-12-2026",
-        "fechafin": "13-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/xiv-open-de-ajedrez-navidad-2026-huercal-de-almeria"
-    },
-    {
-        "origin": "info64",
         "nombre": "VII Torneo de navidad sub8-sub12-",
         "ciudad": "Guardamar del segura",
         "fechaini": "13-12-2026",
@@ -2269,15 +2221,15 @@
     },
     {
         "origin": "info64",
-        "nombre": "XII Torneo Navidad Libreria Luces",
-        "ciudad": "Malaga",
+        "nombre": "VII Torneo de Navidad – Guardamar del Segura",
+        "ciudad": "Guardamar del Segura",
         "fechaini": "13-12-2026",
         "fechafin": "13-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 36.7647913,
-        "lon": -4.4422005,
-        "link": "https://info64.org/xii-torneo-navidad-libreria-luces"
+        "lat": 38.0899985,
+        "lon": -0.65381,
+        "link": "https://info64.org/viitorneo-de-navidad-guardamar-del-segura"
     },
     {
         "origin": "info64",
@@ -2305,15 +2257,39 @@
     },
     {
         "origin": "info64",
-        "nombre": "VII Torneo de Navidad – Guardamar del Segura",
-        "ciudad": "Guardamar del Segura",
+        "nombre": "XIV Open de Ajedrez NAVIDAD 2026 HUÉRCAL DE ALMERÍA",
+        "ciudad": "Huércal de Almería, Teatro Mul",
         "fechaini": "13-12-2026",
         "fechafin": "13-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 38.0899985,
-        "lon": -0.65381,
-        "link": "https://info64.org/viitorneo-de-navidad-guardamar-del-segura"
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/xiv-open-de-ajedrez-navidad-2026-huercal-de-almeria"
+    },
+    {
+        "origin": "info64",
+        "nombre": "TORNEO NAVIDAD CASINO PRIMITIVO JAEN 2026",
+        "ciudad": "C/ Maestra 16, Jaen",
+        "fechaini": "13-12-2026",
+        "fechafin": "13-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.7662789,
+        "lon": -3.7915838,
+        "link": "https://info64.org/torneo-navidad-casino-primitivo-jaen-2026"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XII Torneo Navidad Libreria Luces",
+        "ciudad": "Malaga",
+        "fechaini": "13-12-2026",
+        "fechafin": "13-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 36.7647913,
+        "lon": -4.4422005,
+        "link": "https://info64.org/xii-torneo-navidad-libreria-luces"
     },
     {
         "origin": "info64",
@@ -2617,18 +2593,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "II COPA DE INVIERNO - VILA-REAL",
-        "ciudad": "Vila-real",
-        "fechaini": "18-12-2026",
-        "fechafin": "20-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.9372616,
-        "lon": -0.1004465,
-        "link": "https://info64.org/ii-copa-de-invierno-vila-real"
-    },
-    {
-        "origin": "info64",
         "nombre": "I Open Internacional Ciudad de Almeria (494564)",
         "ciudad": "Almeria",
         "fechaini": "18-12-2026",
@@ -2638,6 +2602,18 @@
         "lat": 36.8685739,
         "lon": -2.3120282,
         "link": "https://info64.org/i-open-internacional-ciudad-de-almeria-494564"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II COPA DE INVIERNO - VILA-REAL",
+        "ciudad": "Vila-real",
+        "fechaini": "18-12-2026",
+        "fechafin": "20-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.9372616,
+        "lon": -0.1004465,
+        "link": "https://info64.org/ii-copa-de-invierno-vila-real"
     },
     {
         "origin": "info64",
@@ -2722,6 +2698,54 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1533343.aspx?lan=2"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Torneo de Ajedrez Navidad 2026 (Sub-1600)",
+        "ciudad": "Alcalá de Henares",
+        "fechaini": "19-12-2026",
+        "fechafin": "19-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.481954,
+        "lon": -3.363981,
+        "link": "https://info64.org/torneo-de-ajedrez-navidad-2026-sub-1600"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XIV IRT Sub 1800 Les coves de Paterna",
+        "ciudad": "Paterna",
+        "fechaini": "19-12-2026",
+        "fechafin": "20-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.5259423,
+        "lon": -0.4733018,
+        "link": "https://info64.org/xiv-irt-sub-1800-les-coves-de-paterna"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XI Memorial Paco Allegue",
+        "ciudad": "Pontedeume",
+        "fechaini": "19-12-2026",
+        "fechafin": "19-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.4007283,
+        "lon": -8.1497914,
+        "link": "https://info64.org/xi-memorial-paco-allegue"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XII Open Internacional Villa de Santa Pola",
+        "ciudad": "Santa Pola",
+        "fechaini": "19-12-2026",
+        "fechafin": "19-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.1923641,
+        "lon": -0.5555464,
+        "link": "https://info64.org/xii-open-internacional-villa-de-santa-pola"
     },
     {
         "origin": "info64",
@@ -2833,18 +2857,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XII Open Internacional Villa de Santa Pola",
-        "ciudad": "Santa Pola",
-        "fechaini": "19-12-2026",
-        "fechafin": "19-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.1923641,
-        "lon": -0.5555464,
-        "link": "https://info64.org/xii-open-internacional-villa-de-santa-pola"
-    },
-    {
-        "origin": "info64",
         "nombre": "IV Torneo Rosalia de Castro  Concello de Padron",
         "ciudad": "Padron",
         "fechaini": "19-12-2026",
@@ -2878,18 +2890,6 @@
         "lat": 40.656478,
         "lon": -4.7002172,
         "link": "https://info64.org/iii-open-de-navidad-de-ajedrez-rapido"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XIV IRT Sub 1800 Les coves de Paterna",
-        "ciudad": "Paterna",
-        "fechaini": "19-12-2026",
-        "fechafin": "20-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.5259423,
-        "lon": -0.4733018,
-        "link": "https://info64.org/xiv-irt-sub-1800-les-coves-de-paterna"
     },
     {
         "origin": "info64",
@@ -3109,6 +3109,18 @@
     },
     {
         "origin": "info64",
+        "nombre": "I TORNEO INFANTIL ARES",
+        "ciudad": "CÁCERES",
+        "fechaini": "20-12-2026",
+        "fechafin": "20-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.4745175,
+        "lon": -6.3716761,
+        "link": "https://info64.org/i-torneo-infantil-ares"
+    },
+    {
+        "origin": "info64",
         "nombre": "III Torneo de ajedrez Villa de Montijo",
         "ciudad": "Montijo -",
         "fechaini": "20-12-2026",
@@ -3178,18 +3190,6 @@
         "lat": 42.1359936,
         "lon": -8.626518,
         "link": "https://info64.org/iii-open-nadal-crc-porrino-2026"
-    },
-    {
-        "origin": "info64",
-        "nombre": "I TORNEO INFANTIL ARES",
-        "ciudad": "CÁCERES",
-        "fechaini": "20-12-2026",
-        "fechafin": "20-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.4745175,
-        "lon": -6.3716761,
-        "link": "https://info64.org/i-torneo-infantil-ares"
     },
     {
         "origin": "info64",
@@ -3541,6 +3541,30 @@
     },
     {
         "origin": "info64",
+        "nombre": "V Open Internacional de Navidad Diagonal Alcorcon",
+        "ciudad": "Alcorcon",
+        "fechaini": "26-12-2026",
+        "fechafin": "30-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.3492998,
+        "lon": -3.8284295,
+        "link": "https://info64.org/v-open-internacional-de-navidad-diagonal-alcorcon"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI Abierto Internacional de Ajedrez Torre de los Guzmanes",
+        "ciudad": "c/ Carpinteros 21, La Algaba",
+        "fechaini": "26-12-2026",
+        "fechafin": "26-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.46271,
+        "lon": -6.0039912,
+        "link": "https://info64.org/vi-abierto-internacional-de-ajedrez-torre-de-los-guzmanes"
+    },
+    {
+        "origin": "info64",
         "nombre": "III Cerrado de Navidad Diagonal Alcorcon A (GM)",
         "ciudad": "Alcorcon",
         "fechaini": "26-12-2026",
@@ -3550,6 +3574,54 @@
         "lat": 40.3492998,
         "lon": -3.8284295,
         "link": "https://info64.org/iii-cerrado-de-navidad-diagonal-alcorcon-a"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II Torneo de Promoción Excalibur SUB-1800",
+        "ciudad": "Albacete",
+        "fechaini": "26-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.9950921,
+        "lon": -1.8559154,
+        "link": "https://info64.org/ii-torneo-de-promocion-excalibur-sub-1800"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Torneo Navidad de Ajedrez Solidario 2026",
+        "ciudad": "Guadalajara, Espacio Tyce",
+        "fechaini": "26-12-2026",
+        "fechafin": "26-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/torneo-navdad-de-ajedrez-solidario-2026"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II Open Internacional de Castilla y León SUB 1700",
+        "ciudad": "Segovia",
+        "fechaini": "26-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.9481192,
+        "lon": -4.1172101,
+        "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-1700"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II Open Internacional de Castilla y León SUB 2000",
+        "ciudad": "Segovia",
+        "fechaini": "26-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.9481192,
+        "lon": -4.1172101,
+        "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-2000"
     },
     {
         "origin": "info64",
@@ -3589,18 +3661,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "V Open Internacional de Navidad Diagonal Alcorcon",
-        "ciudad": "Alcorcon",
-        "fechaini": "26-12-2026",
-        "fechafin": "30-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.3492998,
-        "lon": -3.8284295,
-        "link": "https://info64.org/v-open-internacional-de-navidad-diagonal-alcorcon"
-    },
-    {
-        "origin": "info64",
         "nombre": "XIV TORNEO DE NAVIDAD - ABSOLUTO",
         "ciudad": "Valdepeñas",
         "fechaini": "26-12-2026",
@@ -3625,18 +3685,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "II Open Internacional de Castilla y León SUB 2000",
-        "ciudad": "Segovia",
-        "fechaini": "26-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.9481192,
-        "lon": -4.1172101,
-        "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-2000"
-    },
-    {
-        "origin": "info64",
         "nombre": "VII Open Internacional de Ajedrez Dama Negra",
         "ciudad": "Alicante",
         "fechaini": "26-12-2026",
@@ -3646,42 +3694,6 @@
         "lat": 38.3436365,
         "lon": -0.4881708,
         "link": "https://info64.org/vii-open-internacional-de-ajedrez-dama-negra"
-    },
-    {
-        "origin": "info64",
-        "nombre": "II Open Internacional de Castilla y León SUB 1700",
-        "ciudad": "Segovia",
-        "fechaini": "26-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.9481192,
-        "lon": -4.1172101,
-        "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-1700"
-    },
-    {
-        "origin": "info64",
-        "nombre": "II Torneo de Promoción Excalibur SUB-1800",
-        "ciudad": "Albacete",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.9950921,
-        "lon": -1.8559154,
-        "link": "https://info64.org/ii-torneo-de-promocion-excalibur-sub-1800"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Torneo Navidad de Ajedrez Solidario 2026",
-        "ciudad": "Guadalajara, Espacio Tyce",
-        "fechaini": "26-12-2026",
-        "fechafin": "26-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/torneo-navdad-de-ajedrez-solidario-2026"
     },
     {
         "origin": "info64",
@@ -3997,6 +4009,30 @@
     },
     {
         "origin": "info64",
+        "nombre": "III Torneo La Muela Infantil",
+        "ciudad": "Zaragoza",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 41.6915847,
+        "lon": -0.9101268,
+        "link": "https://info64.org/iii-torneo-la-muela-infantil"
+    },
+    {
+        "origin": "info64",
+        "nombre": "III Torneo La Muela",
+        "ciudad": "Zaragoza",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 41.6915847,
+        "lon": -0.9101268,
+        "link": "https://info64.org/iii-torneo-la-muela"
+    },
+    {
+        "origin": "info64",
         "nombre": "torneig nadal 2026",
         "ciudad": "Montserrat",
         "fechaini": "27-12-2026",
@@ -4057,18 +4093,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "III Torneo La Muela Infantil",
-        "ciudad": "Zaragoza",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 41.6915847,
-        "lon": -0.9101268,
-        "link": "https://info64.org/iii-torneo-la-muela-infantil"
-    },
-    {
-        "origin": "info64",
         "nombre": "III Torneo La Muela no federados",
         "ciudad": "Zaragoza",
         "fechaini": "27-12-2026",
@@ -4078,18 +4102,6 @@
         "lat": 41.6915847,
         "lon": -0.9101268,
         "link": "https://info64.org/iii-torneo-la-muela-no-federados"
-    },
-    {
-        "origin": "info64",
-        "nombre": "III Torneo La Muela",
-        "ciudad": "Zaragoza",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 41.6915847,
-        "lon": -0.9101268,
-        "link": "https://info64.org/iii-torneo-la-muela"
     },
     {
         "origin": "info64",
@@ -4213,18 +4225,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "III TORNEO NAVIDAD BIBLIOTECA, ABSOLUTO",
-        "ciudad": "Orihuela",
-        "fechaini": "30-12-2026",
-        "fechafin": "30-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.0275575,
-        "lon": -0.9130957,
-        "link": "https://info64.org/iii-torneo-navidad-biblioteca-absoluto"
-    },
-    {
-        "origin": "info64",
         "nombre": "III TORNEO NAVIDAD BIBLIOTECA, INFANTIL (SUB12)",
         "ciudad": "Orihuela",
         "fechaini": "30-12-2026",
@@ -4234,6 +4234,18 @@
         "lat": 38.0275575,
         "lon": -0.9130957,
         "link": "https://info64.org/iii-torneo-navidad-biblioteca-infantil-sub12"
+    },
+    {
+        "origin": "info64",
+        "nombre": "III TORNEO NAVIDAD BIBLIOTECA, ABSOLUTO",
+        "ciudad": "Orihuela",
+        "fechaini": "30-12-2026",
+        "fechafin": "30-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.0275575,
+        "lon": -0.9130957,
+        "link": "https://info64.org/iii-torneo-navidad-biblioteca-absoluto"
     },
     {
         "origin": "chess-results",
@@ -4453,6 +4465,18 @@
     },
     {
         "origin": "info64",
+        "nombre": "Torneo Blitz TUSSAM – 52 Open Sevilla 2027",
+        "ciudad": "Sevilla",
+        "fechaini": "08-01-2027",
+        "fechafin": "08-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3886303,
+        "lon": -5.9953403,
+        "link": "https://info64.org/torneo-blitz-tussam-52-open-sevilla-2027"
+    },
+    {
+        "origin": "info64",
         "nombre": "52 Abierto Internacional Ciudad de Sevilla 2027. In memoriam Ricardo Montecatine",
         "ciudad": "Sevilla",
         "fechaini": "08-01-2027",
@@ -4489,18 +4513,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "II Torneo de Reyes Blitz 2027",
-        "ciudad": "Zamora",
-        "fechaini": "09-01-2027",
-        "fechafin": "09-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 41.6857693,
-        "lon": -5.942315,
-        "link": "https://info64.org/ii-torneo-de-reyes-blitz-2027"
-    },
-    {
-        "origin": "info64",
         "nombre": "III Torneo Internacional Femenino Diputación de Sevilla 2027",
         "ciudad": "Sevilla",
         "fechaini": "09-01-2027",
@@ -4510,6 +4522,18 @@
         "lat": 37.3886303,
         "lon": -5.9953403,
         "link": "https://info64.org/iii-torneo-internacional-femenino-diputacion-de-sevilla-2027"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II Torneo de Reyes Blitz 2027",
+        "ciudad": "Zamora",
+        "fechaini": "09-01-2027",
+        "fechafin": "09-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 41.6857693,
+        "lon": -5.942315,
+        "link": "https://info64.org/ii-torneo-de-reyes-blitz-2027"
     },
     {
         "origin": "chess-results",
@@ -5362,6 +5386,30 @@
         "lat": 40.0004404,
         "lon": 3.8352372,
         "link": "https://chess-results.com/tnr1488866.aspx?lan=2"
+    },
+    {
+        "origin": "info64",
+        "nombre": "III Torneo Blitz de las Croquetas “Victor Aviles”",
+        "ciudad": "Collado Villalba",
+        "fechaini": "02-04-2027",
+        "fechafin": "14-05-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.6483467,
+        "lon": -3.9819765,
+        "link": "https://info64.org/iii-torneo-blitz-de-las-croquetas-victor-aviles"
+    },
+    {
+        "origin": "info64",
+        "nombre": "IV Open Madrid Chess Academy 2027",
+        "ciudad": "Collado Villalba",
+        "fechaini": "02-04-2027",
+        "fechafin": "14-05-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.6483467,
+        "lon": -3.9819765,
+        "link": "https://info64.org/iv-open-madrid-chess-academy-2027"
     },
     {
         "origin": "chess-results",
