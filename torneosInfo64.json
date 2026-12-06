@@ -1,6 +1,126 @@
 [
     {
         "origin": "info64",
+        "nombre": "III Torneo de ajedrez Villa de Montijo",
+        "ciudad": "Montijo -",
+        "fechaini": "20-12-2026",
+        "fechafin": "20-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.9098936,
+        "lon": -6.6151799,
+        "link": "https://info64.org/iii-torneo-de-ajedrez-villa-de-montijo"
+    },
+    {
+        "origin": "info64",
+        "nombre": "III Cerrado de Navidad Diagonal Alcorcon A (GM)",
+        "ciudad": "Alcorcon",
+        "fechaini": "26-12-2026",
+        "fechafin": "30-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.3492998,
+        "lon": -3.8284295,
+        "link": "https://info64.org/iii-cerrado-de-navidad-diagonal-alcorcon-a"
+    },
+    {
+        "origin": "info64",
+        "nombre": "III Cerrado de Navidad Diagonal Alcorcon B (IM)",
+        "ciudad": "Alcorcon",
+        "fechaini": "26-12-2026",
+        "fechafin": "30-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.3492998,
+        "lon": -3.8284295,
+        "link": "https://info64.org/iii-cerrado-de-navidad-diagonal-alcorcon-b"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Campeonato Copa por Equipos de Jáen 2026",
+        "ciudad": "Villanueva de la Reina",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.0051678,
+        "lon": -3.9146981,
+        "link": "https://info64.org/team/campeonato-copa-por-equipos-de-jaen-2026"
+    },
+    {
+        "origin": "info64",
+        "nombre": "IV Torneo Rapidas Akeru Vicalvaro",
+        "ciudad": "Madrid",
+        "fechaini": "19-12-2026",
+        "fechafin": "19-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.416782,
+        "lon": -3.703507,
+        "link": "https://info64.org/iv-torneo-rapidas-akeru-vicalvaro"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub1800",
+        "ciudad": "Villablanca",
+        "fechaini": "26-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3028005,
+        "lon": -7.3423138,
+        "link": "https://info64.org/vi-bambuchess-chess-festival-open-irt-sub1800"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub2400",
+        "ciudad": "Villablanca",
+        "fechaini": "26-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3028005,
+        "lon": -7.3423138,
+        "link": "https://info64.org/vi-bambuchess-chess-festival-open-irt-sub2400"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Torneo Blitz Sub-14 Akeru Vicalvaro",
+        "ciudad": "Madrid",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.416782,
+        "lon": -3.703507,
+        "link": "https://info64.org/torneo-blitz-sub-14-akeru-vicalvaro"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XXX Torneo de Navidad - XIII Isidoro de la Fuente",
+        "ciudad": "Centru Cultural Mieres",
+        "fechaini": "13-12-2026",
+        "fechafin": "20-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.2511582,
+        "lon": -5.7729289,
+        "link": "https://info64.org/xxx-torneo-de-navidad-xiii-isidoro-de-la-fuente"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI Torneo de Ajedrez de Posadas",
+        "ciudad": "Posadas",
+        "fechaini": "08-12-2026",
+        "fechafin": "08-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.8017289,
+        "lon": -5.107031,
+        "link": "https://info64.org/vi-torneo-de-ajedrez-de-posadas"
+    },
+    {
+        "origin": "info64",
         "nombre": "XXVI Abierto de la Constitucion",
         "ciudad": "San Sebastian de los Reyes",
         "fechaini": "05-12-2026",
@@ -337,18 +457,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XXX Torneo de Navidad - XIII Isidoro de la Fuente",
-        "ciudad": "Centru Cultural Mieres",
-        "fechaini": "13-12-2026",
-        "fechafin": "20-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.2511582,
-        "lon": -5.7729289,
-        "link": "https://info64.org/xxx-torneo-de-navidad-xiii-isidoro-de-la-fuente"
-    },
-    {
-        "origin": "info64",
         "nombre": "VIII Torneo Ajedrez Navidad 2026 - Infantil",
         "ciudad": "Miguelturra",
         "fechaini": "13-12-2026",
@@ -361,18 +469,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "III Cerrado de Navidad Diagonal Alcorcon B (IM)",
-        "ciudad": "Alcorcon",
-        "fechaini": "26-12-2026",
-        "fechafin": "30-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.3492998,
-        "lon": -3.8284295,
-        "link": "https://info64.org/iii-cerrado-de-navidad-diagonal-alcorcon-b"
-    },
-    {
-        "origin": "info64",
         "nombre": "II COPA DE INVIERNO - VILA-REAL",
         "ciudad": "Vila-real",
         "fechaini": "18-12-2026",
@@ -382,18 +478,6 @@
         "lat": 39.9372616,
         "lon": -0.1004465,
         "link": "https://info64.org/ii-copa-de-invierno-vila-real"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Campeonato Copa por Equipos de Jáen 2026",
-        "ciudad": "Villanueva de la Reina",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.0051678,
-        "lon": -3.9146981,
-        "link": "https://info64.org/team/campeonato-copa-por-equipos-de-jaen-2026"
     },
     {
         "origin": "info64",
@@ -478,18 +562,6 @@
         "lat": 38.0899985,
         "lon": -0.65381,
         "link": "https://info64.org/viitorneo-de-navidad-guardamar-del-segura"
-    },
-    {
-        "origin": "info64",
-        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub1800",
-        "ciudad": "Villablanca",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3028005,
-        "lon": -7.3423138,
-        "link": "https://info64.org/vi-bambuchess-chess-festival-open-irt-sub1800"
     },
     {
         "origin": "info64",
@@ -670,18 +742,6 @@
         "lat": 36.6242841,
         "lon": -4.4995448,
         "link": "https://info64.org/x-torneo-de-ajedrez-centro-asturiano"
-    },
-    {
-        "origin": "info64",
-        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub2400",
-        "ciudad": "Villablanca",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3028005,
-        "lon": -7.3423138,
-        "link": "https://info64.org/vi-bambuchess-chess-festival-open-irt-sub2400"
     },
     {
         "origin": "info64",
@@ -1021,18 +1081,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "III Torneo de ajedrez Villa de Montijo",
-        "ciudad": "Montijo -",
-        "fechaini": "20-12-2026",
-        "fechafin": "20-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.9098936,
-        "lon": -6.6151799,
-        "link": "https://info64.org/iii-torneo-de-ajedrez-villa-de-montijo"
-    },
-    {
-        "origin": "info64",
         "nombre": "IX T. Navidad en Mora",
         "ciudad": "Mora",
         "fechaini": "13-12-2026",
@@ -1090,18 +1138,6 @@
         "lat": 39.4745175,
         "lon": -6.3716761,
         "link": "https://info64.org/i-torneo-infantil-ares"
-    },
-    {
-        "origin": "info64",
-        "nombre": "VI Torneo de Ajedrez de Posadas",
-        "ciudad": "Posadas",
-        "fechaini": "08-12-2026",
-        "fechafin": "08-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.8017289,
-        "lon": -5.107031,
-        "link": "https://info64.org/vi-torneo-de-ajedrez-de-posadas"
     },
     {
         "origin": "info64",
@@ -1378,18 +1414,6 @@
         "lat": 40.3492998,
         "lon": -3.8284295,
         "link": "https://info64.org/v-open-de-rapidas-de-navidad-diagonal-alcorcon"
-    },
-    {
-        "origin": "info64",
-        "nombre": "III Cerrado de Navidad Diagonal Alcorcon A (GM)",
-        "ciudad": "Alcorcon",
-        "fechaini": "26-12-2026",
-        "fechafin": "30-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.3492998,
-        "lon": -3.8284295,
-        "link": "https://info64.org/iii-cerrado-de-navidad-diagonal-alcorcon-a"
     },
     {
         "origin": "info64",
@@ -2290,30 +2314,6 @@
         "lat": 38.3436365,
         "lon": -0.4881708,
         "link": "https://info64.org/juegos-escolares-municipales-alicante-jornada-2-prebenjamin"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Torneo Blitz Sub-14 Akeru Vicalvaro",
-        "ciudad": "Madrid",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.416782,
-        "lon": -3.703507,
-        "link": "https://info64.org/torneo-blitz-sub-14-akeru-vicalvaro"
-    },
-    {
-        "origin": "info64",
-        "nombre": "IV Torneo Rapidas Akeru Vicalvaro",
-        "ciudad": "Madrid",
-        "fechaini": "19-12-2026",
-        "fechafin": "19-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.416782,
-        "lon": -3.703507,
-        "link": "https://info64.org/iv-torneo-rapidas-akeru-vicalvaro"
     },
     {
         "origin": "info64",
