@@ -385,18 +385,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Torneo Social Club de Ajedrez Los Carteros 2026",
-        "ciudad": "Centro Cívico Los Carteros. Avenida Pino Montano, 31. 41015 Sevilla",
-        "fechaini": "03-11-2026",
-        "fechafin": "10-12-2026",
-        "organizador": "Club de Ajedrez Los Carteros",
-        "ritmo": "30'+10\"",
-        "lat": 37.4113385,
-        "lon": -5.9715397,
-        "link": "https://chess-results.com/tnr1529040.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "CAMPEONATO DE TENERIFE POR EQUIPOS 2027 - PREFEREN",
         "ciudad": "Tenerife, Islas Canarias (España)",
         "fechaini": "07-11-2026",
@@ -1114,18 +1102,6 @@
         "lat": 37.6155018,
         "lon": -0.987511,
         "link": "https://chess-results.com/tnr1554754.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Trofeo Rector Universidad de Almería",
-        "ciudad": "Universidad de Almeria",
-        "fechaini": "10-12-2026",
-        "fechafin": "10-12-2026",
-        "organizador": "UAL",
-        "ritmo": "10+2",
-        "lat": 36.8298118,
-        "lon": -2.405707,
-        "link": "https://chess-results.com/tnr1562117.aspx?lan=2"
     },
     {
         "origin": "info64",
@@ -2062,6 +2038,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://info64.org/ii-torneo-ajedrez-en-femenino"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "5a Ronda Classificació Circuit de Santanyí",
+        "ciudad": "Centre Cívic de Calonge (Carrer de Rafael Adrover nº2)",
+        "fechaini": "13-12-2026",
+        "fechafin": "13-12-2026",
+        "organizador": "Francisco Vagace - Club Escacs Santanyí",
+        "ritmo": "5'+3\"",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1562891.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -3254,13 +3242,13 @@
     {
         "origin": "chess-results",
         "nombre": "I OPEN DE AJEDREZ DE CABANES",
-        "ciudad": "Cabanes (Castellón)",
+        "ciudad": "Casal Jove de Cabanes (Castellón)",
         "fechaini": "20-12-2026",
         "fechafin": "20-12-2026",
         "organizador": "Escuela Ajedrez Castellón",
-        "ritmo": "5' + 3\"",
-        "lat": 40.1564567,
-        "lon": 0.0437829,
+        "ritmo": "7' + 3\"",
+        "lat": 40.4167,
+        "lon": -3.7033,
         "link": "https://chess-results.com/tnr1528489.aspx?lan=2"
     },
     {
@@ -3295,8 +3283,8 @@
         "fechafin": "20-12-2026",
         "organizador": "CLUB RUY LÓPEZ DE LUCENA",
         "ritmo": "8 MINUTOS + 3 SEGUNDOS POR JUGADA",
-        "lat": 37.4122378,
-        "lon": -4.4758954,
+        "lat": 37.4118985,
+        "lon": -4.4769995,
         "link": "https://chess-results.com/tnr1541555.aspx?lan=2"
     },
     {
@@ -3931,8 +3919,8 @@
         "fechafin": "30-12-2026",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "90 min + 30 sec per move from the first move",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1418723.aspx?lan=2"
     },
     {
@@ -4165,12 +4153,12 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "I OPEN DE AJEDREZ VALL D'ALBA",
+        "nombre": "I OPEN DE AJEDREZ DE VALL D'ALBA",
         "ciudad": "Vall d'Alba (Castellón)",
         "fechaini": "27-12-2026",
         "fechafin": "27-12-2026",
         "organizador": "Escuela Ajedrez Castellón",
-        "ritmo": "5' + 3\"",
+        "ritmo": "7' + 3\"",
         "lat": 40.1758674,
         "lon": -0.0351001,
         "link": "https://chess-results.com/tnr1528483.aspx?lan=2"
@@ -4210,6 +4198,18 @@
         "lat": 43.3224219,
         "lon": -1.9838889,
         "link": "https://info64.org/i-donostiako-gazte-sub-18-txapelketa"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Gabonetako Xake Txapelketa 2026",
+        "ciudad": "Zumaia",
+        "fechaini": "28-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "Kbi Zumaiako",
+        "ritmo": "3+2",
+        "lat": 43.296653,
+        "lon": -2.2571182,
+        "link": "https://chess-results.com/tnr1562850.aspx?lan=2"
     },
     {
         "origin": "info64",
