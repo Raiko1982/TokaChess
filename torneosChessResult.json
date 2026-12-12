@@ -859,8 +859,8 @@
         "fechafin": "30-12-2026",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "90 min + 30 sec per move from the first move",
-        "lat": 38.3915493,
-        "lon": -0.5208521,
+        "lat": 38.3889426,
+        "lon": -0.5176876,
         "link": "https://chess-results.com/tnr1418723.aspx?lan=2"
     },
     {
@@ -1075,8 +1075,8 @@
         "fechafin": "20-12-2026",
         "organizador": "CLUB RUY LÓPEZ DE LUCENA",
         "ritmo": "8 MINUTOS + 3 SEGUNDOS POR JUGADA",
-        "lat": 37.4118985,
-        "lon": -4.4769995,
+        "lat": 37.4115904,
+        "lon": -4.4781042,
         "link": "https://chess-results.com/tnr1541555.aspx?lan=2"
     },
     {
@@ -1321,6 +1321,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "XXVII TORNEO DE NAVIDAD",
+        "ciudad": "CASA DEL AJEDREZ DE SEVILLA",
+        "fechaini": "19-12-2026",
+        "fechafin": "19-12-2026",
+        "organizador": "CASA DEL AJEDREZ DE SEVILLA",
+        "ritmo": "7 minutos + 2 segundos",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1564806.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "XXXII Open de Navidad Escayola Estrada 2026",
         "ciudad": "Casa del Pueblo, C/Carmen Picazo 12, Chiclana de la Frontera",
         "fechaini": "19-12-2026",
@@ -1383,8 +1395,8 @@
         "origin": "chess-results",
         "nombre": "XXV Blitz Arcade - 7ª Etapa Circuito Urbano",
         "ciudad": "Checkpoint Arcade Bar. C/Feria, 49. Sevilla.",
-        "fechaini": "18-12-2026",
-        "fechafin": "18-12-2026",
+        "fechaini": "16-12-2026",
+        "fechafin": "16-12-2026",
         "organizador": "Checkpoint Arcade Bar",
         "ritmo": "5 minutos + 3 segundos / jugada",
         "lat": 40.4167,
@@ -1813,6 +1825,54 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "II TORNEO DE CASAS POR EDADES GENERAL",
+        "ciudad": "PALACIO DE PIONEROS SANTA ISABEL",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "PALACIO DE PIONEROS",
+        "ritmo": "12+2",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1564652.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "II TORNEO DE CASAS POR EDADES SUB-10",
+        "ciudad": "PALACIO DE PIONEROS SANTA ISABEL",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "PALACIO DE PIONEROS",
+        "ritmo": "12+2",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1564654.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "II TORNEO DE CASAS POR EDADES SUB-12",
+        "ciudad": "PALACIO DE PIONEROS SANTA ISABEL",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "PALACIO DE PIONEROS",
+        "ritmo": "12+2",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1564653.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "II TORNEO DE CASAS POR EDADES SUB-8",
+        "ciudad": "PALACIO DE PIONEROS SANTA ISABEL",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "PALACIO DE PIONEROS",
+        "ritmo": "12+2",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1564655.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "III ENAE Chess Open Absoluto (Murcia)",
         "ciudad": "ENAE Business School",
         "fechaini": "12-12-2026",
@@ -1849,6 +1909,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "III Rapidas Sabados Didactica Temporada 2026-2027",
+        "ciudad": "Madrid",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "",
+        "ritmo": "8+3",
+        "lat": 40.416782,
+        "lon": -3.703507,
+        "link": "https://chess-results.com/tnr1565081.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "IV ACTIVO INTERNACIONAL FRANCISCO PULIDO PACO PULI",
         "ciudad": "Vega de San Mateo",
         "fechaini": "12-12-2026",
@@ -1870,6 +1942,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1560155.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "LARUNBATAK GXT abenduak 12",
+        "ciudad": "",
+        "fechaini": "12-12-2026",
+        "fechafin": "12-12-2026",
+        "organizador": "",
+        "ritmo": "",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1564737.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1897,15 +1981,15 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Torneo de Partidas Rápidas - García Espinar - 2026",
-        "ciudad": "Peña Ajedrecística Oromana - Parque Centro S/N, Alcalá de Guadaíra (Sevilla)",
+        "nombre": "Torneo de Navidad 2026 - Club de Ajedrez Ateneo-EL",
+        "ciudad": "Elche",
         "fechaini": "12-12-2026",
         "fechafin": "12-12-2026",
-        "organizador": "Peña Ajedrecística Oromana",
-        "ritmo": "5' + 0''",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1534870.aspx?lan=2"
+        "organizador": "Club de Ajedrez Ateneo-ELX",
+        "ritmo": "12+3",
+        "lat": 38.2653307,
+        "lon": -0.6988391,
+        "link": "https://chess-results.com/tnr1565179.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1993,51 +2077,15 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "XII Torneo Navideño de Ajedrez Santurtzi 2026Absol",
-        "ciudad": "Santurtzi (Bizkaia) SPAIN",
+        "nombre": "XIII SUNWAY SITGES INTERNATIONAL CHESS FESTIVAL 20",
+        "ciudad": "Hotel Sunway Playa Golf & Spa, Sitges (Barcelona)",
         "fechaini": "12-12-2026",
         "fechafin": "12-12-2026",
-        "organizador": "Rodriguez Rodriguez, Luis J. 22249060",
-        "ritmo": "10 minutos",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1560818.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "XII Torneo Navideño de Ajedrez Santurtzi 2026Aleví",
-        "ciudad": "Santurtzi (Bizkaia) SPAIN",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "Rodriguez Rodriguez, Luis J. 22249060",
-        "ritmo": "10 minutos",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1560770.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "XII Torneo Navideño de Ajedrez Santurtzi 2026Cadet",
-        "ciudad": "Santurtzi (Bizkaia) SPAIN",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "Rodriguez Rodriguez, Luis J. 22249060",
-        "ritmo": "10 minutos",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1560788.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "XII Torneo Navideño de Ajedrez Santurtzi 2026Infan",
-        "ciudad": "Santurtzi (Bizkaia) SPAIN",
-        "fechaini": "12-12-2026",
-        "fechafin": "12-12-2026",
-        "organizador": "Rodriguez Rodriguez, Luis J. 22249060",
-        "ritmo": "10 minutos",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1560778.aspx?lan=2"
+        "organizador": "Club d'Escacs Sunway Sitges y Penya d'Escacs Casino Prado Suburense",
+        "ritmo": "1 min. + 1 sec. incr. per move starting move 1",
+        "lat": 41.2244891,
+        "lon": 1.7836178,
+        "link": "https://chess-results.com/tnr1565215.aspx?lan=2"
     },
     {
         "origin": "chess-results",
