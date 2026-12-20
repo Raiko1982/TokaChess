@@ -7,8 +7,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7892629,
-        "lon": 0.1683655,
+        "lat": 38.7887163,
+        "lon": 0.1653074,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
@@ -450,7 +450,7 @@
         "fechaini": "16-01-2027",
         "fechafin": "16-01-2027",
         "organizador": "Sant Antoni de Gata de Gorgos",
-        "ritmo": "5 minuts+3 segons d'increment per jugada",
+        "ritmo": "7 minuts+3 segons d'increment per jugada",
         "lat": 38.7735186,
         "lon": 0.082105,
         "link": "https://chess-results.com/tnr1562178.aspx?lan=2"
@@ -1261,7 +1261,7 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "XV Festival Internacional Ciudad de Lorca - B - Su",
+        "nombre": "XV Festival Internacional Ciudad de Lorca - Torneo",
         "ciudad": "Palacio de Ferias y Congresos Alcalde Francisco Jódar Alonso. Lorca, Murcia",
         "fechaini": "26-12-2026",
         "fechafin": "27-12-2026",
@@ -1357,18 +1357,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "1-42 Kattu Jaialdia S20 (2006-2011) - Azkoitia 202",
-        "ciudad": "https://maps.app.goo.gl/b7H2h4oNMgcW7MSi6",
-        "fechaini": "20-12-2026",
-        "fechafin": "20-12-2026",
-        "organizador": "Anaitasuna-Kakute Xake Taldea",
-        "ritmo": "Blitz, 3 minutos + 2 segundos de incremento",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1461823.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "2-42 Kattu Jaialdia S14 (2012-2013) - Azkoitia 202",
         "ciudad": "https://maps.app.goo.gl/b7H2h4oNMgcW7MSi6",
         "fechaini": "20-12-2026",
@@ -1390,6 +1378,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1544520.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "42 Kattu Memoriala Jaialdia - Azkoitia 2026",
+        "ciudad": "",
+        "fechaini": "20-12-2026",
+        "fechafin": "20-12-2026",
+        "organizador": "Anaitasuna-Kakute Xake Taldea",
+        "ritmo": "Blitz, 5´+3\"",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1461823.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1471,9 +1471,21 @@
         "fechafin": "20-12-2026",
         "organizador": "CLUB RUY LÓPEZ DE LUCENA",
         "ritmo": "8 MINUTOS + 3 SEGUNDOS POR JUGADA",
-        "lat": 37.4118985,
-        "lon": -4.4769995,
+        "lat": 37.4115904,
+        "lon": -4.4781042,
         "link": "https://chess-results.com/tnr1541555.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "JAQUE A LA PoBREZA 2026",
+        "ciudad": "Beraun",
+        "fechaini": "20-12-2026",
+        "fechafin": "20-12-2026",
+        "organizador": "BERAUN BERA XAKE TALDEA",
+        "ritmo": "5+3",
+        "lat": 43.31119,
+        "lon": -1.913096,
+        "link": "https://chess-results.com/tnr1571189.aspx?lan=2"
     },
     {
         "origin": "chess-results",
