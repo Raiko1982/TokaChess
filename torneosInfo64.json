@@ -1,6 +1,138 @@
 [
     {
         "origin": "info64",
+        "nombre": "Torneo de Ajedrez Navidad 2026",
+        "ciudad": "Corral de Calatrava",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.8573077,
+        "lon": -4.0807008,
+        "link": "https://info64.org/torneo-de-ajedrez-navidad-2026"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II Open Internacional de Castilla y León SUB 1700",
+        "ciudad": "Segovia",
+        "fechaini": "26-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.9481192,
+        "lon": -4.1172101,
+        "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-1700"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XVII Torneo de Reyes 2027",
+        "ciudad": "Zamora",
+        "fechaini": "10-01-2027",
+        "fechafin": "10-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 41.6857693,
+        "lon": -5.942315,
+        "link": "https://info64.org/xvii-torneo-de-reyes-2027"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XVI Torneo Social Peon Escarlata Navidad 2026",
+        "ciudad": "Aviles",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.5555299,
+        "lon": -5.9222186,
+        "link": "https://info64.org/xvi-torneo-social-peon-escarlata-navidad-2026"
+    },
+    {
+        "origin": "info64",
+        "nombre": "IX Torneo Solidario Memorial Jorge Pistono Escuela",
+        "ciudad": "CMI del Llano, Gijón",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono-escuela"
+    },
+    {
+        "origin": "info64",
+        "nombre": "IX Torneo Solidario Memorial Jorge Pistono Mis Primeros Jaques",
+        "ciudad": "CMI del Llano, Gijón",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono-mis-primeros-jaques"
+    },
+    {
+        "origin": "info64",
+        "nombre": "II Torneo de Promoción Excalibur SUB-1800",
+        "ciudad": "Albacete",
+        "fechaini": "26-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.9950921,
+        "lon": -1.8559154,
+        "link": "https://info64.org/ii-torneo-de-promocion-excalibur-sub-1800"
+    },
+    {
+        "origin": "info64",
+        "nombre": "52 Abierto Internacional Ciudad de Sevilla 2027. In memoriam Ricardo Montecatine",
+        "ciudad": "Sevilla",
+        "fechaini": "08-01-2027",
+        "fechafin": "16-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3886303,
+        "lon": -5.9953403,
+        "link": "https://info64.org/52-abierto-internacional-ciudad-de-sevilla-2027"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI Magistral Villa de Zahara 2027",
+        "ciudad": "Zahara",
+        "fechaini": "24-03-2027",
+        "fechafin": "28-03-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 36.8405841,
+        "lon": -5.3905374,
+        "link": "https://info64.org/vi-magistral-villa-de-zahara-2027"
+    },
+    {
+        "origin": "info64",
+        "nombre": "III Torneo Internacional Femenino Diputación de Sevilla 2027",
+        "ciudad": "Sevilla",
+        "fechaini": "09-01-2027",
+        "fechafin": "10-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3886303,
+        "lon": -5.9953403,
+        "link": "https://info64.org/iii-torneo-internacional-femenino-diputacion-de-sevilla-2027"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Torneo Navidad de Ajedrez Solidario 2026",
+        "ciudad": "Guadalajara, Espacio Tyce",
+        "fechaini": "26-12-2026",
+        "fechafin": "26-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/torneo-navdad-de-ajedrez-solidario-2026"
+    },
+    {
+        "origin": "info64",
         "nombre": "V Open de Rapidas de Navidad Diagonal Alcorcon",
         "ciudad": "Alcorcon",
         "fechaini": "03-01-2027",
@@ -34,18 +166,6 @@
         "lat": 36.7413698,
         "lon": -3.521282,
         "link": "https://info64.org/i-open-caballo-lento"
-    },
-    {
-        "origin": "info64",
-        "nombre": "II Open Internacional de Castilla y León SUB 1700",
-        "ciudad": "Segovia",
-        "fechaini": "26-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.9481192,
-        "lon": -4.1172101,
-        "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-1700"
     },
     {
         "origin": "info64",
@@ -157,18 +277,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "Torneo Navidad de Ajedrez Solidario 2026",
-        "ciudad": "Guadalajara, Espacio Tyce",
-        "fechaini": "26-12-2026",
-        "fechafin": "26-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/torneo-navdad-de-ajedrez-solidario-2026"
-    },
-    {
-        "origin": "info64",
         "nombre": "IV Torneo de Navidad Escuelas Deportivas Santa Maria del Paramo 2026",
         "ciudad": "Santa Maria del Paramo",
         "fechaini": "21-12-2026",
@@ -202,18 +310,6 @@
         "lat": 37.6951954,
         "lon": -1.772291,
         "link": "https://info64.org/xv-festival-internacional-ciudad-de-lorca-a-sub2200"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XVII Torneo de Reyes 2027",
-        "ciudad": "Zamora",
-        "fechaini": "10-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 41.6857693,
-        "lon": -5.942315,
-        "link": "https://info64.org/xvii-torneo-de-reyes-2027"
     },
     {
         "origin": "info64",
@@ -337,18 +433,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "52 Abierto Internacional Ciudad de Sevilla 2027. In memoriam Ricardo Montecatine",
-        "ciudad": "Sevilla",
-        "fechaini": "08-01-2027",
-        "fechafin": "16-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3886303,
-        "lon": -5.9953403,
-        "link": "https://info64.org/52-abierto-internacional-ciudad-de-sevilla-2027"
-    },
-    {
-        "origin": "info64",
         "nombre": "XXX Torneo Pueblo Nuevo  Martes y Jueves",
         "ciudad": "Madrid",
         "fechaini": "12-01-2027",
@@ -358,18 +442,6 @@
         "lat": 40.416782,
         "lon": -3.703507,
         "link": "https://info64.org/xxx-torneo-pueblo-nuevo-martes-y-jueves"
-    },
-    {
-        "origin": "info64",
-        "nombre": "IX Torneo Solidario Memorial Jorge Pistono Escuela",
-        "ciudad": "CMI del Llano, Gijón",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono-escuela"
     },
     {
         "origin": "info64",
@@ -442,18 +514,6 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://info64.org/i-torneo-de-ajedrez-benefico-esclerosis-multiple"
-    },
-    {
-        "origin": "info64",
-        "nombre": "II Torneo de Promoción Excalibur SUB-1800",
-        "ciudad": "Albacete",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.9950921,
-        "lon": -1.8559154,
-        "link": "https://info64.org/ii-torneo-de-promocion-excalibur-sub-1800"
     },
     {
         "origin": "info64",
@@ -538,18 +598,6 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono"
-    },
-    {
-        "origin": "info64",
-        "nombre": "IX Torneo Solidario Memorial Jorge Pistono Mis Primeros Jaques",
-        "ciudad": "CMI del Llano, Gijón",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono-mis-primeros-jaques"
     },
     {
         "origin": "info64",
@@ -718,18 +766,6 @@
         "lat": 43.3624468,
         "lon": -1.7914309,
         "link": "https://info64.org/2026eko-gipuzkoako-emakumezkoen-txapelketa"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XVI Torneo Social Peon Escarlata Navidad 2026",
-        "ciudad": "Aviles",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.5555299,
-        "lon": -5.9222186,
-        "link": "https://info64.org/xvi-torneo-social-peon-escarlata-navidad-2026"
     },
     {
         "origin": "info64",
@@ -922,18 +958,6 @@
         "lat": 38.0275575,
         "lon": -0.9130957,
         "link": "https://info64.org/iii-torneo-navidad-biblioteca-absoluto"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Torneo de Ajedrez Navidad 2026",
-        "ciudad": "Corral de Calatrava",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.8573077,
-        "lon": -4.0807008,
-        "link": "https://info64.org/torneo-de-ajedrez-navidad-2026"
     },
     {
         "origin": "info64",
@@ -1474,30 +1498,6 @@
         "lat": 36.7647913,
         "lon": -4.4422005,
         "link": "https://info64.org/team/campeonato-de-malaga-por-equipos-preferente-2027"
-    },
-    {
-        "origin": "info64",
-        "nombre": "VI Magistral Villa de Zahara 2027",
-        "ciudad": "Zahara",
-        "fechaini": "24-03-2027",
-        "fechafin": "28-03-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 36.8405841,
-        "lon": -5.3905374,
-        "link": "https://info64.org/vi-magistral-villa-de-zahara-2027"
-    },
-    {
-        "origin": "info64",
-        "nombre": "III Torneo Internacional Femenino Diputación de Sevilla 2027",
-        "ciudad": "Sevilla",
-        "fechaini": "09-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3886303,
-        "lon": -5.9953403,
-        "link": "https://info64.org/iii-torneo-internacional-femenino-diputacion-de-sevilla-2027"
     },
     {
         "origin": "info64",
