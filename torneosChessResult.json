@@ -487,8 +487,8 @@
         "fechafin": "08-03-2027",
         "organizador": "CA Monteolivete",
         "ritmo": "30+30",
-        "lat": 39.4593043,
-        "lon": -0.3638668,
+        "lat": 40.4167,
+        "lon": -3.7033,
         "link": "https://chess-results.com/tnr1555556.aspx?lan=2"
     },
     {
@@ -841,6 +841,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "VI Torneo Reyes Atalaya-Ateneo S16",
+        "ciudad": "",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Diego",
+        "ritmo": "10'+2",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1571866.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "GAMBITO DE DAMA",
         "ciudad": "ZARAGOZA.  ZARAGOZA CAMPING OCÉANO ATLÁNTICO",
         "fechaini": "01-01-2027",
@@ -1054,6 +1066,18 @@
         "lat": 41.3825802,
         "lon": 2.177073,
         "link": "https://chess-results.com/tnr1514398.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "I Blitz Ferroviario - 8ª Etapa Circuito Urbano",
+        "ciudad": "C/ Salvador Allende, 3. Sevilla.",
+        "fechaini": "26-12-2026",
+        "fechafin": "26-12-2026",
+        "organizador": "CDCR Ferroviario de Sevilla",
+        "ritmo": "5 minutos + 3 segundos / jugada",
+        "lat": 37.4223383,
+        "lon": -5.9843587,
+        "link": "https://chess-results.com/tnr1571773.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1357,39 +1381,15 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "II TORNEO DE NAVIDAD PAI",
-        "ciudad": "C/Pastor Miguel Blanco Ferrer, Local 1. San Fernando",
-        "fechaini": "21-12-2026",
-        "fechafin": "21-12-2026",
+        "nombre": "Torneig de Nadal IES Marratxí",
+        "ciudad": "Marratxí",
+        "fechaini": "22-12-2026",
+        "fechafin": "22-12-2026",
         "organizador": "",
-        "ritmo": "8+3",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1567522.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "IV Social Navideño sub 12 Martintxo 2026",
-        "ciudad": "Club de ajedrez Martintxo",
-        "fechaini": "21-12-2026",
-        "fechafin": "21-12-2026",
-        "organizador": "Club de ajedrez Martintxo",
-        "ritmo": "10+0",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1529962.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "IV TORNEO ESCUELA DEPORTIVA GINES JUVENTUS 1ER TRI",
-        "ciudad": "Bar la Clave",
-        "fechaini": "21-12-2026",
-        "fechafin": "21-12-2026",
-        "organizador": "Club Ajedrez Abgena Gines",
-        "ritmo": "8'+3\"",
-        "lat": 41.3991021,
-        "lon": 2.1708201,
-        "link": "https://chess-results.com/tnr1571702.aspx?lan=2"
+        "ritmo": "3 minuts + 2 segons",
+        "lat": 39.6268438,
+        "lon": 2.7359332,
+        "link": "https://chess-results.com/tnr1571942.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1821,7 +1821,7 @@
         "ritmo": "60+30",
         "lat": 36.7468565,
         "lon": -3.8790164,
-        "link": "https://chess-results.com/tnr1545350.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1535887.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1833,19 +1833,7 @@
         "ritmo": "60+30",
         "lat": 36.7468565,
         "lon": -3.8790164,
-        "link": "https://chess-results.com/tnr1535887.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "XX TORNEO LOCAL NERJA 26 27 GRUPO A",
-        "ciudad": "",
-        "fechaini": "11-11-2026",
-        "fechafin": "20-03-2027",
-        "organizador": "CLUB DE AJEDREZ BALCÓN DE EUROPA",
-        "ritmo": "60+30",
-        "lat": 39.3260685,
-        "lon": -4.8379791,
-        "link": "https://chess-results.com/tnr1535901.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1545350.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1861,14 +1849,26 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "XX TORNEO LOCAL NERJA 26 27 GRUPO A",
+        "ciudad": "",
+        "fechaini": "11-11-2026",
+        "fechafin": "20-03-2027",
+        "organizador": "CLUB DE AJEDREZ BALCÓN DE EUROPA",
+        "ritmo": "60+30",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1535901.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "CAMPEONATO DE TENERIFE POR EQUIPOS 2027 - PREFEREN",
         "ciudad": "Tenerife, Islas Canarias (España)",
         "fechaini": "07-11-2026",
         "fechafin": "10-04-2027",
         "organizador": "Federación Insular de Ajedrez de Tenerife",
         "ritmo": "90 minutos + 30 segundos de incremento por jugada",
-        "lat": 28.4738096,
-        "lon": -16.3007092,
+        "lat": 28.4671447,
+        "lon": -16.2484482,
         "link": "https://chess-results.com/tnr1530441.aspx?lan=2"
     },
     {
