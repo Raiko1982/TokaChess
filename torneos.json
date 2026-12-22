@@ -355,8 +355,8 @@
         "fechafin": "10-04-2027",
         "organizador": "Federación Insular de Ajedrez de Tenerife",
         "ritmo": "90 minutos + 30 segundos de incremento por jugada",
-        "lat": 28.4671447,
-        "lon": -16.2484482,
+        "lat": 28.4738096,
+        "lon": -16.3007092,
         "link": "https://chess-results.com/tnr1530441.aspx?lan=2"
     },
     {
@@ -1117,12 +1117,36 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "IV Torneo de Ajedrez EAC",
+        "ciudad": "Polideportivo San Pablo calle doctor Laffon Sotto s/n",
+        "fechaini": "22-12-2026",
+        "fechafin": "22-12-2026",
+        "organizador": "",
+        "ritmo": "8 minutos +3 segundos",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1572256.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "Torneig B de Nadal IES Marratxi",
         "ciudad": "Marratxi",
         "fechaini": "22-12-2026",
         "fechafin": "22-12-2026",
         "organizador": "",
-        "ritmo": "",
+        "ritmo": "3 minuts + 2 segons",
+        "lat": 39.6268438,
+        "lon": 2.7359332,
+        "link": "https://chess-results.com/tnr1572369.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Torneig de Nadal IES Marratxí",
+        "ciudad": "Marratxí",
+        "fechaini": "22-12-2026",
+        "fechafin": "22-12-2026",
+        "organizador": "",
+        "ritmo": "3 minuts + 2 segons",
         "lat": 39.6268438,
         "lon": 2.7359332,
         "link": "https://chess-results.com/tnr1571942.aspx?lan=2"
@@ -1807,8 +1831,8 @@
         "fechafin": "30-12-2026",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "90 min + 30 sec per move from the first move",
-        "lat": 38.3915493,
-        "lon": -0.5208521,
+        "lat": 38.3889426,
+        "lon": -0.5176876,
         "link": "https://chess-results.com/tnr1418723.aspx?lan=2"
     },
     {
@@ -3043,8 +3067,8 @@
         "fechafin": "08-03-2027",
         "organizador": "CA Monteolivete",
         "ritmo": "30+30",
-        "lat": 39.4593043,
-        "lon": -0.3638668,
+        "lat": 40.4167,
+        "lon": -3.7033,
         "link": "https://chess-results.com/tnr1555556.aspx?lan=2"
     },
     {
@@ -3382,6 +3406,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1521115.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "I Obert Tres Peons 45+30 U2000",
+        "ciudad": "Barcelona (Bcn)",
+        "fechaini": "18-01-2027",
+        "fechafin": "08-03-2027",
+        "organizador": "Francesc Fernandez Goyanes",
+        "ritmo": "45´+30\"",
+        "lat": 41.3819033,
+        "lon": 2.1762519,
+        "link": "https://chess-results.com/tnr1568368.aspx?lan=2"
     },
     {
         "origin": "info64",
