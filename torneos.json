@@ -613,6 +613,18 @@
     },
     {
         "origin": "info64",
+        "nombre": "Campeonato de Liga por Equipos de Madrid 2026/2027 - Segunda B",
+        "ciudad": "Madrid",
+        "fechaini": "22-11-2026",
+        "fechafin": "07-03-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.416782,
+        "lon": -3.703507,
+        "link": "https://info64.org/team/campeonato-de-liga-por-equipos-de-madrid-20262027-segunda-b"
+    },
+    {
+        "origin": "info64",
         "nombre": "Campeonato de Liga por Equipos de Madrid 2026/2027 - Tercera",
         "ciudad": "Madrid",
         "fechaini": "22-11-2026",
@@ -646,18 +658,6 @@
         "lat": 40.416782,
         "lon": -3.703507,
         "link": "https://info64.org/team/campeonato-de-liga-por-equipos-de-madrid-20262027-segunda-c"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Campeonato de Liga por Equipos de Madrid 2026/2027 - Segunda B",
-        "ciudad": "Madrid",
-        "fechaini": "22-11-2026",
-        "fechafin": "07-03-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.416782,
-        "lon": -3.703507,
-        "link": "https://info64.org/team/campeonato-de-liga-por-equipos-de-madrid-20262027-segunda-b"
     },
     {
         "origin": "info64",
@@ -1021,39 +1021,27 @@
     },
     {
         "origin": "info64",
-        "nombre": "I ABIERTO DE NAVIDAD CIUDAD DE MUTXAMEL",
-        "ciudad": "Mutxamel",
-        "fechaini": "21-12-2026",
-        "fechafin": "23-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.4136518,
-        "lon": -0.444471,
-        "link": "https://info64.org/i-abierto-de-navidad-ciudad-de-mutxamel"
-    },
-    {
-        "origin": "info64",
-        "nombre": "I Torneo Pechado Vila da Pobra Rápido",
-        "ciudad": "A Pobra do Caramiñal",
+        "nombre": "Torneo de Navidad 2026",
+        "ciudad": "Oberena",
         "fechaini": "23-12-2026",
         "fechafin": "23-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 42.6291227,
-        "lon": -8.9370382,
-        "link": "https://info64.org/i-torneo-pechado-vila-da-pobra-rapido"
+        "lat": 42.8043917,
+        "lon": -1.6373277,
+        "link": "https://info64.org/torneo-de-navidad-2026-1"
     },
     {
         "origin": "info64",
-        "nombre": "I Torneo Pechado Vila da Pobra Blitz",
-        "ciudad": "A Pobra do Caramiñal",
+        "nombre": "I TORNEIG DE NADAL 'EL GARBI'",
+        "ciudad": "Soc. Rec. El Garbí",
         "fechaini": "23-12-2026",
         "fechafin": "23-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 42.6291227,
-        "lon": -8.9370382,
-        "link": "https://info64.org/i-torneo-pechado-vila-da-pobra-blitz"
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/i-torneig-de-nadal-el-garbi"
     },
     {
         "origin": "info64",
@@ -1069,15 +1057,15 @@
     },
     {
         "origin": "info64",
-        "nombre": "I TORNEIG DE NADAL 'EL GARBI'",
-        "ciudad": "Soc. Rec. El Garbí",
+        "nombre": "I Torneo Pechado Vila da Pobra Rápido",
+        "ciudad": "A Pobra do Caramiñal",
         "fechaini": "23-12-2026",
         "fechafin": "23-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/i-torneig-de-nadal-el-garbi"
+        "lat": 42.6291227,
+        "lon": -8.9370382,
+        "link": "https://info64.org/i-torneo-pechado-vila-da-pobra-rapido"
     },
     {
         "origin": "chess-results",
@@ -1129,6 +1117,78 @@
     },
     {
         "origin": "info64",
+        "nombre": "IV ERLAC Nadal",
+        "ciudad": "A Coruña",
+        "fechaini": "26-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.3454621,
+        "lon": -8.4138519,
+        "link": "https://info64.org/iv-erlac-nadal-sub2400"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub2400",
+        "ciudad": "Villablanca",
+        "fechaini": "26-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3028005,
+        "lon": -7.3423138,
+        "link": "https://info64.org/vi-bambuchess-chess-festival-open-irt-sub2400"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI Bambuchess Chess Festival – Blitz",
+        "ciudad": "Villablanca",
+        "fechaini": "26-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3028005,
+        "lon": -7.3423138,
+        "link": "https://info64.org/vi-bambuchess-chess-festival-blitz"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Open Santa Baia de Laias",
+        "ciudad": "Ourense",
+        "fechaini": "26-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 42.1939629,
+        "lon": -7.537124,
+        "link": "https://info64.org/open-santa-baia-de-laias"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XV Festival Internacional Ciudad de Lorca - Torneo B (Sub-1800)",
+        "ciudad": "Lorca",
+        "fechaini": "26-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.6951954,
+        "lon": -1.772291,
+        "link": "https://info64.org/xv-festival-internacional-ciudad-de-lorca-b-sub1800"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XV Festival Internacional Ciudad de Lorca - Torneo A (Sub-2200)",
+        "ciudad": "Lorca",
+        "fechaini": "26-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.6951954,
+        "lon": -1.772291,
+        "link": "https://info64.org/xv-festival-internacional-ciudad-de-lorca-a-sub2200"
+    },
+    {
+        "origin": "info64",
         "nombre": "Torneo de Navidad Ensidesa 2026",
         "ciudad": "Aviles",
         "fechaini": "26-12-2026",
@@ -1162,42 +1222,6 @@
         "lat": 40.3492998,
         "lon": -3.8284295,
         "link": "https://info64.org/v-open-internacional-de-navidad-diagonal-alcorcon"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XV Festival Internacional Ciudad de Lorca - Torneo A (Sub-2200)",
-        "ciudad": "Lorca",
-        "fechaini": "26-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.6951954,
-        "lon": -1.772291,
-        "link": "https://info64.org/xv-festival-internacional-ciudad-de-lorca-a-sub2200"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XV Festival Internacional Ciudad de Lorca - Torneo B (Sub-1800)",
-        "ciudad": "Lorca",
-        "fechaini": "26-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.6951954,
-        "lon": -1.772291,
-        "link": "https://info64.org/xv-festival-internacional-ciudad-de-lorca-b-sub1800"
-    },
-    {
-        "origin": "info64",
-        "nombre": "IV ERLAC Nadal",
-        "ciudad": "A Coruña",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.3454621,
-        "lon": -8.4138519,
-        "link": "https://info64.org/iv-erlac-nadal-sub2400"
     },
     {
         "origin": "info64",
@@ -1321,30 +1345,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub2400",
-        "ciudad": "Villablanca",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3028005,
-        "lon": -7.3423138,
-        "link": "https://info64.org/vi-bambuchess-chess-festival-open-irt-sub2400"
-    },
-    {
-        "origin": "info64",
-        "nombre": "VI Bambuchess Chess Festival – Blitz",
-        "ciudad": "Villablanca",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3028005,
-        "lon": -7.3423138,
-        "link": "https://info64.org/vi-bambuchess-chess-festival-blitz"
-    },
-    {
-        "origin": "info64",
         "nombre": "II Open Internacional de Castilla y León SUB 2300",
         "ciudad": "Segovia",
         "fechaini": "26-12-2026",
@@ -1354,18 +1354,6 @@
         "lat": 40.9481192,
         "lon": -4.1172101,
         "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-2300"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Open Santa Baia de Laias",
-        "ciudad": "Ourense",
-        "fechaini": "26-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 42.1939629,
-        "lon": -7.537124,
-        "link": "https://info64.org/open-santa-baia-de-laias"
     },
     {
         "origin": "info64",
@@ -1789,15 +1777,39 @@
     },
     {
         "origin": "info64",
-        "nombre": "Campeonato Copa por Equipos de Jáen 2026",
-        "ciudad": "Villanueva de la Reina",
+        "nombre": "Torneo de Ajedrez de Navidad 2026 Distrito Vicálvaro",
+        "ciudad": "Madrid",
         "fechaini": "27-12-2026",
         "fechafin": "27-12-2026",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 38.0051678,
-        "lon": -3.9146981,
-        "link": "https://info64.org/team/campeonato-copa-por-equipos-de-jaen-2026"
+        "lat": 40.416782,
+        "lon": -3.703507,
+        "link": "https://info64.org/torneo-de-ajedrez-de-navidad-2026-distrito-vicalvaro"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XXII Torneo Internacional de Navidad de Ajedrez de Pozuelo de Alarcon",
+        "ciudad": "Pozuelo de Alarcón",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4346528,
+        "lon": -3.814834,
+        "link": "https://info64.org/xxii-torneo-internacional-de-navidad-de-ajedrez-de-pozuelo-de-alarcon"
+    },
+    {
+        "origin": "info64",
+        "nombre": "IX Torneo Solidario Memorial Jorge Pistono Mis Primeros Jaques",
+        "ciudad": "CMI del Llano, Gijón",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono-mis-primeros-jaques"
     },
     {
         "origin": "info64",
@@ -1813,6 +1825,30 @@
     },
     {
         "origin": "info64",
+        "nombre": "XVI IRT Sub 2400 Navidad Alzira 2026",
+        "ciudad": "Alzira",
+        "fechaini": "27-12-2026",
+        "fechafin": "30-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.151212,
+        "lon": -0.4346556,
+        "link": "https://info64.org/xvi-irt-sub-2400-navidad-alzira-2026"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Campeonato Copa por Equipos de Jáen 2026",
+        "ciudad": "Villanueva de la Reina",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.0051678,
+        "lon": -3.9146981,
+        "link": "https://info64.org/team/campeonato-copa-por-equipos-de-jaen-2026"
+    },
+    {
+        "origin": "info64",
         "nombre": "IX Torneo Solidario Memorial Jorge Pistono Escuela",
         "ciudad": "CMI del Llano, Gijón",
         "fechaini": "27-12-2026",
@@ -1822,18 +1858,6 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono-escuela"
-    },
-    {
-        "origin": "info64",
-        "nombre": "IX Torneo Solidario Memorial Jorge Pistono Mis Primeros Jaques",
-        "ciudad": "CMI del Llano, Gijón",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/ix-torneo-solidario-memorial-jorge-pistono-mis-primeros-jaques"
     },
     {
         "origin": "info64",
@@ -1933,30 +1957,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "Torneo de Ajedrez de Navidad 2026 Distrito Vicálvaro",
-        "ciudad": "Madrid",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.416782,
-        "lon": -3.703507,
-        "link": "https://info64.org/torneo-de-ajedrez-de-navidad-2026-distrito-vicalvaro"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XVI IRT Sub 2400 Navidad Alzira 2026",
-        "ciudad": "Alzira",
-        "fechaini": "27-12-2026",
-        "fechafin": "30-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.151212,
-        "lon": -0.4346556,
-        "link": "https://info64.org/xvi-irt-sub-2400-navidad-alzira-2026"
-    },
-    {
-        "origin": "info64",
         "nombre": "Torneo de Ajedrez Navidad 2026",
         "ciudad": "Corral de Calatrava",
         "fechaini": "27-12-2026",
@@ -1990,18 +1990,6 @@
         "lat": 36.7413698,
         "lon": -3.521282,
         "link": "https://info64.org/i-open-caballo-lento"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XXII Torneo Internacional de Navidad de Ajedrez de Pozuelo de Alarcon",
-        "ciudad": "Pozuelo de Alarcón",
-        "fechaini": "27-12-2026",
-        "fechafin": "27-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4346528,
-        "lon": -3.814834,
-        "link": "https://info64.org/xxii-torneo-internacional-de-navidad-de-ajedrez-de-pozuelo-de-alarcon"
     },
     {
         "origin": "info64",
@@ -2521,6 +2509,18 @@
     },
     {
         "origin": "info64",
+        "nombre": "I Torneo de Navidad de Daimiel - Sub12",
+        "ciudad": "Daimiel",
+        "fechaini": "03-01-2027",
+        "fechafin": "03-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.072196,
+        "lon": -3.6143611,
+        "link": "https://info64.org/i-torneo-de-navidad-de-daimiel-sub12"
+    },
+    {
+        "origin": "info64",
         "nombre": "IV Torneo de Navidad Villa de Grado 2026",
         "ciudad": "Grado",
         "fechaini": "03-01-2027",
@@ -2542,18 +2542,6 @@
         "lat": 40.3492998,
         "lon": -3.8284295,
         "link": "https://info64.org/v-open-de-rapidas-de-navidad-diagonal-alcorcon"
-    },
-    {
-        "origin": "info64",
-        "nombre": "I Torneo de Navidad de Daimiel - Sub12",
-        "ciudad": "Daimiel",
-        "fechaini": "03-01-2027",
-        "fechafin": "03-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.072196,
-        "lon": -3.6143611,
-        "link": "https://info64.org/i-torneo-de-navidad-de-daimiel-sub12"
     },
     {
         "origin": "info64",
@@ -2893,18 +2881,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XVII Torneo de Reyes 2027",
-        "ciudad": "Zamora",
-        "fechaini": "10-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 41.6857693,
-        "lon": -5.942315,
-        "link": "https://info64.org/xvii-torneo-de-reyes-2027"
-    },
-    {
-        "origin": "info64",
         "nombre": "XIV Torneo de Ajedrez ACD Jeyma",
         "ciudad": "Bolaños de Calatrava",
         "fechaini": "10-01-2027",
@@ -2914,6 +2890,18 @@
         "lat": 38.9062533,
         "lon": -3.6629811,
         "link": "https://info64.org/xiv-torneo-de-ajedrez-acd-jeyma"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XVII Torneo de Reyes 2027",
+        "ciudad": "Zamora",
+        "fechaini": "10-01-2027",
+        "fechafin": "10-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 41.6857693,
+        "lon": -5.942315,
+        "link": "https://info64.org/xvii-torneo-de-reyes-2027"
     },
     {
         "origin": "chess-results",
