@@ -2869,6 +2869,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "Liga por equipos de Gran Canaria 2027 - Primera",
+        "ciudad": "Gran Canaria - Islas Canarias - España",
+        "fechaini": "09-01-2027",
+        "fechafin": "06-03-2027",
+        "organizador": "Federación Insular de Gran Canaria",
+        "ritmo": "90 minutos + 30 segundos de incrmento por jugada",
+        "lat": 28.3717505,
+        "lon": -16.7106013,
+        "link": "https://chess-results.com/tnr1572632.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "XIV Olimpiada Interescolar de Ajedrez 2027Diputaci",
         "ciudad": "Palacio de Congreso y Exposiciones. Avenida Alcalde Luis Uruñuela; 1. SEVILLA",
         "fechaini": "09-01-2027",
@@ -3552,6 +3564,18 @@
         "link": "https://chess-results.com/tnr1462155.aspx?lan=2"
     },
     {
+        "origin": "chess-results",
+        "nombre": "XXXVII Obert d'escacs absolut Vila de Benissa 2027",
+        "ciudad": "Centre d’Art Taller Ivars de Benissa. (hora de Comienzo las 9:30)",
+        "fechaini": "24-01-2027",
+        "fechafin": "24-01-2027",
+        "organizador": "Club d'Escacs Benissa",
+        "ritmo": "5 minuts per jugador + 3 segons d'increment per jugada.",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1572622.aspx?lan=2"
+    },
+    {
         "origin": "info64",
         "nombre": "VI Blitz Friday RGCC - Enero",
         "ciudad": "Gijon",
@@ -3886,6 +3910,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1565762.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "I Open Internacional de Ajedrez La Manga",
+        "ciudad": "La Manga",
+        "fechaini": "19-03-2027",
+        "fechafin": "23-03-2027",
+        "organizador": "Jose Lara Lopez",
+        "ritmo": "90 min + 30 seg",
+        "lat": 38.0054054,
+        "lon": -2.6039991,
+        "link": "https://chess-results.com/tnr1565604.aspx?lan=2"
     },
     {
         "origin": "info64",
@@ -4279,8 +4315,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7892629,
-        "lon": 0.1683655,
+        "lat": 38.7891991,
+        "lon": 0.1683179,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
