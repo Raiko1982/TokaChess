@@ -19,8 +19,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7891991,
-        "lon": 0.1683179,
+        "lat": 38.7892629,
+        "lon": 0.1683655,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
@@ -861,7 +861,7 @@
         "ritmo": "7 minutos + 3 segundos",
         "lat": 40.4167,
         "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1566535.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1566539.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -873,7 +873,7 @@
         "ritmo": "7 minutos + 3 segundos",
         "lat": 40.4167,
         "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1566539.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1566535.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -934,6 +934,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1556680.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "BLITZ REYES MAGOS ÉBANO 2027",
+        "ciudad": "San Cristobal De La Laguna",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "",
+        "ritmo": "Blitz: 3min +2sec increment per move starting from move 1",
+        "lat": 28.4857715,
+        "lon": -16.3159422,
+        "link": "https://chess-results.com/tnr1573286.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1222,30 +1234,6 @@
         "lat": 41.2851837,
         "lon": -1.2751857,
         "link": "https://chess-results.com/tnr1556429.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Campeonato Gipuzkoa Femenino",
-        "ciudad": "Damarri kalea, 1  Hondarribia (Gipuzkoa)",
-        "fechaini": "26-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "Gipuzkoako Xake Federazioa - Hondarribia-Marlaxka X.K.",
-        "ritmo": "90 min. + 30 seg.",
-        "lat": 43.361517,
-        "lon": -1.7909673,
-        "link": "https://chess-results.com/tnr1561836.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Campeonato Gipuzkoa Veteranos",
-        "ciudad": "Damarri kalea, 1  Hondarribia (Gipuzkoa)",
-        "fechaini": "26-12-2026",
-        "fechafin": "31-12-2026",
-        "organizador": "Gipuzkoako Xake Federazioa - Hondarribia-Marlaxka X.K.",
-        "ritmo": "90 min. + 30 seg.",
-        "lat": 43.361517,
-        "lon": -1.7909673,
-        "link": "https://chess-results.com/tnr1561835.aspx?lan=2"
     },
     {
         "origin": "chess-results",
