@@ -1477,18 +1477,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Open de Navidad 2026",
-        "ciudad": "Complejo Multideportivo La Pechina",
-        "fechaini": "26-12-2026",
-        "fechafin": "30-12-2026",
-        "organizador": "",
-        "ritmo": "90min + 30 seg per move",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1530710.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "V Open Internacional de Navidad Diagonal Alcorcon",
         "ciudad": "Alcorcon (Madrid)",
         "fechaini": "26-12-2026",
@@ -1579,8 +1567,8 @@
         "fechafin": "30-12-2026",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "90 min + 30 sec per move from the first move",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1418723.aspx?lan=2"
     },
     {
@@ -1589,11 +1577,23 @@
         "ciudad": "Zaragoza",
         "fechaini": "26-12-2026",
         "fechafin": "26-12-2026",
-        "organizador": "",
+        "organizador": "Casa de Castilla y León",
         "ritmo": "5' + 3\"",
         "lat": 41.6915847,
         "lon": -0.9101268,
         "link": "https://chess-results.com/tnr1561542.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "XIV SOCIAL DEL POLVORON 2026 ADULTOS",
+        "ciudad": "Palacio de Pioneros Santa Isabel",
+        "fechaini": "26-12-2026",
+        "fechafin": "26-12-2026",
+        "organizador": "Luis Iglesias Fernández",
+        "ritmo": "10+2",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1573810.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -2026,6 +2026,18 @@
         "lat": 43.296653,
         "lon": -2.2571182,
         "link": "https://chess-results.com/tnr1562850.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "TORNEO INFANTIL DE AJEDREZ - BIBLIOTECA EDITOR JOS",
+        "ciudad": "Biblioteca Editor José Manuel Lara, Alcalá de Guadaíra",
+        "fechaini": "28-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "Peña Ajedrecística Oromana",
+        "ritmo": "5' + 3''",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1574099.aspx?lan=2"
     },
     {
         "origin": "info64",
@@ -4279,8 +4291,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7887163,
-        "lon": 0.1653074,
+        "lat": 38.7891991,
+        "lon": 0.1683179,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
