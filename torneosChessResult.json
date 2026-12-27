@@ -115,8 +115,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7892629,
-        "lon": 0.1683655,
+        "lat": 38.7891991,
+        "lon": 0.1683179,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
@@ -700,7 +700,7 @@
         "nombre": "XXI Torneo Social Anaitasuna Kakute Azkoitia 2027",
         "ciudad": "",
         "fechaini": "16-01-2027",
-        "fechafin": "10-10-2027",
+        "fechafin": "10-04-2027",
         "organizador": "Anaitasuna-Kakute Xake Taldea",
         "ritmo": "Standard, 45 minutos + 30 segundos por jugada",
         "lat": 39.3260685,
@@ -1141,6 +1141,30 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "XXIV torneo de ReyesCategoría A",
+        "ciudad": "",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club Ajedrez Alfaro",
+        "ritmo": "10 minutos a caída de bandera",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1575273.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "XXIV torneo de ReyesCategoría B",
+        "ciudad": "",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club Ajedrez Alfaro",
+        "ritmo": "10 minutos a caída de bandera",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1575274.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "GAMBITO DE DAMA",
         "ciudad": "ZARAGOZA.  ZARAGOZA CAMPING OCÉANO ATLÁNTICO",
         "fechaini": "01-01-2027",
@@ -1285,6 +1309,54 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "Dos Hermanas N26 S12",
+        "ciudad": "Biblioteca Municipal de Dos Hermanas, Huerta Palacios",
+        "fechaini": "28-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "Delegación de Deportes Ayuntamiento de Dos Hermanas",
+        "ritmo": "5' finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1575304.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Dos Hermanas N26 S14",
+        "ciudad": "Biblioteca Municipal de Dos Hermnas, Huerta Palacios",
+        "fechaini": "28-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "Delegación de Deporte Ayuntamiento de Dos Hermanas",
+        "ritmo": "5' finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1575303.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Dos Hermanas N26 S16-18",
+        "ciudad": "Biblioteca Municipal de Dos Hermanas, Huerta Palacios",
+        "fechaini": "28-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "Delegación de Deportes Auntamiento de Dos Hermanas",
+        "ritmo": "5' finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1575302.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Dos Hermanas N26, S8-10",
+        "ciudad": "Biblioteca Municipal de Dos Hermanas, Huerta Palacios",
+        "fechaini": "28-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "Delegación de Deporte Ayuntamiento de Dos Hermanas",
+        "ritmo": "5' finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1563408.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "Gabonetako Xake Txapelketa 2026",
         "ciudad": "Zumaia",
         "fechaini": "28-12-2026",
@@ -1294,6 +1366,30 @@
         "lat": 43.296653,
         "lon": -2.2571182,
         "link": "https://chess-results.com/tnr1562850.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Nadal Balanguera 2026",
+        "ciudad": "",
+        "fechaini": "28-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "",
+        "ritmo": "5",
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "link": "https://chess-results.com/tnr1575234.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Torneig sub14 Nadal és viu  a Pòrtol",
+        "ciudad": "Pòrtol (Marratxí)",
+        "fechaini": "28-12-2026",
+        "fechafin": "28-12-2026",
+        "organizador": "Club d'Escacs Unió Marratxí",
+        "ritmo": "5 m + 3 s Bronstein",
+        "lat": 39.6173362,
+        "lon": 2.77162,
+        "link": "https://chess-results.com/tnr1575231.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1381,6 +1477,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "TORNEO NAVIDAD FRA 2026",
+        "ciudad": "LOGROÑO",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "F. R. A.",
+        "ritmo": "5 Min + 3 Seg",
+        "lat": 42.4661196,
+        "lon": -2.4396676,
+        "link": "https://chess-results.com/tnr1575215.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "Torneo Social A.A.A. 2026",
         "ciudad": "Calle La Gasca, 23. Zaragoza",
         "fechaini": "27-12-2026",
@@ -1390,6 +1498,42 @@
         "lat": 41.2851837,
         "lon": -1.2751857,
         "link": "https://chess-results.com/tnr1556429.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "V Torneo de Navidad Urb.Bosque Real - Laguna de Du",
+        "ciudad": "Urbanizacion Bosque Real (Laguna de Duero)",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "Urbanizacion Bosque Real, Laguna de Duero",
+        "ritmo": "10 minutos + 5 segundos de incremento",
+        "lat": 41.559163,
+        "lon": -4.7163782,
+        "link": "https://chess-results.com/tnr1575245.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "V Torneo de Navidad Urb.Bosque Real - Laguna de Du",
+        "ciudad": "Urbanizacion Bosque Real (Laguna de Duero)",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "Urbanizacion Bosque Real, Laguna de Duero",
+        "ritmo": "10 minutos",
+        "lat": 41.559163,
+        "lon": -4.7163782,
+        "link": "https://chess-results.com/tnr1575236.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "V Torneo de Navidad Urb.Bosque Real - Laguna de Du",
+        "ciudad": "Urbanizacion Bosque Real (Laguna de Duero)",
+        "fechaini": "27-12-2026",
+        "fechafin": "27-12-2026",
+        "organizador": "Urbanizacion Bosque Real, Laguna de Duero",
+        "ritmo": "10 minutos",
+        "lat": 41.559163,
+        "lon": -4.7163782,
+        "link": "https://chess-results.com/tnr1575230.aspx?lan=2"
     },
     {
         "origin": "chess-results",
