@@ -145,14 +145,26 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "IX Torneo Relampago Internacional Dama Negra",
+        "ciudad": "C. Vicente Savall Pascual, 16, 03690 Sant Vicent del Raspeig, Alicante",
+        "fechaini": "30-05-2027",
+        "fechafin": "30-05-2027",
+        "organizador": "Club de Ajedrez Dama Negra",
+        "ritmo": "3 minutes for game with 2 seconds increment from move 1",
+        "lat": 38.3915493,
+        "lon": -0.5208521,
+        "link": "https://chess-results.com/tnr1575936.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "X Lliga Comarcal per Equips d’Escacs 2027 (SUB 16)",
         "ciudad": "Av. del Trenc d'Alba, 2, 03730 Xàbia, Alacant",
         "fechaini": "29-05-2027",
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7891991,
-        "lon": 0.1683179,
+        "lat": 38.7892629,
+        "lon": 0.1683655,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
@@ -949,6 +961,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "XXVII TORNEO DE AJEDREZ ACTUR REY FERNANDO - MEMOR",
+        "ciudad": "Zaragoza",
+        "fechaini": "09-01-2027",
+        "fechafin": "20-02-2027",
+        "organizador": "Club de Ajedrez Actur-Rey Fernando",
+        "ritmo": "60' + 30\"",
+        "lat": 41.6915847,
+        "lon": -0.9101268,
+        "link": "https://chess-results.com/tnr1575940.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "52 Abierto Internacional Ciudad de Sevilla 2027. I",
         "ciudad": "FIBES Palacio de Congresos. Avda Alcalde Luis Uruñuela, 1 41020-Sevilla",
         "fechaini": "08-01-2027",
@@ -997,6 +1021,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "TORNEO DE REYES 2027 LOS LLANOS DE ARIDANE",
+        "ciudad": "Real Sociedad Aridane, Plaza de España 1 Los Llanos de Aridane",
+        "fechaini": "04-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "CLUB DE AJEDREZ ISLA BONITA",
+        "ritmo": "5 MINUTOS + 3 SEGUNDOS POR MOVIMIENTO",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1575924.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "7º Abierto Internacional \"CIUDAD de ARAHAL\" - Memo",
         "ciudad": "CENTRO EDUCACIÓN PERMANENTE EL ARACHE. C/ Doctor Gamero Nº139 - 41600 Arahal",
         "fechaini": "03-01-2027",
@@ -1017,7 +1053,7 @@
         "ritmo": "7 minutos + 3 segundos",
         "lat": 40.4167,
         "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1566535.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1566539.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1029,7 +1065,7 @@
         "ritmo": "7 minutos + 3 segundos",
         "lat": 40.4167,
         "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1566539.aspx?lan=2"
+        "link": "https://chess-results.com/tnr1566535.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1093,6 +1129,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "XVIII Torneíllo Sauces",
+        "ciudad": "Cartagena",
+        "fechaini": "03-01-2027",
+        "fechafin": "03-01-2027",
+        "organizador": "Club Ajedrez Sauces Cartagena",
+        "ritmo": "10'+5\"",
+        "lat": 37.6155018,
+        "lon": -0.987511,
+        "link": "https://chess-results.com/tnr1575988.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "XX TORNEO AJEDREZ POR LA IGUALDAD 2027 (ABSOLUTO)",
         "ciudad": "VILLAFRANCA DE LOS CABALLEROS - Casa de la Cultura \"Juan Calderón\"",
         "fechaini": "03-01-2027",
@@ -1117,18 +1165,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "BLITZ JUAN CARLOS BRUÑAS 2027",
-        "ciudad": "Centro Sociocultural de Fuente del Lomo, C. San Diego 19, 38370 - La Matanza",
-        "fechaini": "02-01-2027",
-        "fechafin": "02-01-2027",
-        "organizador": "C.D. Caissa Enroque",
-        "ritmo": "3 minutos + 2 segundos de incremento por jugada",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1575572.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "BLITZ REYES MAGOS ÉBANO 2027",
         "ciudad": "San Cristobal De La Laguna",
         "fechaini": "02-01-2027",
@@ -1138,6 +1174,18 @@
         "lat": 28.4857715,
         "lon": -16.3159422,
         "link": "https://chess-results.com/tnr1573286.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "I BLITZ JUAN CARLOS BRUÑAS MARTÍNEZ 2027",
+        "ciudad": "Centro Sociocultural de Fuente del Lomo, C. San Diego 19, 38370 - La Matanza",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "C.D. Caissa Enroque",
+        "ritmo": "3 minutos + 2 segundos de incremento por jugada",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1575572.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1501,18 +1549,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "Cerrado Sub7 - Escuela Ajedrez Castellón",
-        "ciudad": "Escuela Ajedrez Castellón (C/ Doctor Fleming, 21)",
-        "fechaini": "28-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Escuela Ajedrez Castellón",
-        "ritmo": "",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1572005.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "Donostia Gaztea Sub 18",
         "ciudad": "Donostia",
         "fechaini": "28-12-2026",
@@ -1570,66 +1606,6 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1563408.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Gabonetako Xake Txapelketa 2026",
-        "ciudad": "Zumaia",
-        "fechaini": "28-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Kbi Zumaiako",
-        "ritmo": "3+2",
-        "lat": 43.296653,
-        "lon": -2.2571182,
-        "link": "https://chess-results.com/tnr1562850.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Nadal Balanguera 2026",
-        "ciudad": "",
-        "fechaini": "28-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "",
-        "ritmo": "5",
-        "lat": 39.3260685,
-        "lon": -4.8379791,
-        "link": "https://chess-results.com/tnr1575234.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Torneig Obert Nadal és viu a Pòrtol",
-        "ciudad": "Pòrtol (Marratxí)",
-        "fechaini": "28-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Club d'Escacs Unió Marratxí",
-        "ritmo": "5 m + 3 s Bronstein",
-        "lat": 39.6173362,
-        "lon": 2.77162,
-        "link": "https://chess-results.com/tnr1575352.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Torneig sub14 Nadal és viu  a Pòrtol",
-        "ciudad": "Pòrtol (Marratxí)",
-        "fechaini": "28-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Club d'Escacs Unió Marratxí",
-        "ritmo": "5 m + 3 s Bronstein",
-        "lat": 39.6173362,
-        "lon": 2.77162,
-        "link": "https://chess-results.com/tnr1575231.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "TORNEO INFANTIL DE AJEDREZ - BIBLIOTECA EDITOR JOS",
-        "ciudad": "Biblioteca Editor José Manuel Lara, Alcalá de Guadaíra",
-        "fechaini": "28-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Peña Ajedrecística Oromana",
-        "ritmo": "5' + 3''",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://chess-results.com/tnr1574099.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1729,18 +1705,6 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "VI Bambuchess Chess Festival – Blitz",
-        "ciudad": "Villablanca (Huelva)",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Samuel Lares, Jairo 32047100",
-        "ritmo": "3'+2\"",
-        "lat": 37.3028005,
-        "lon": -7.3423138,
-        "link": "https://chess-results.com/tnr1458048.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
         "nombre": "VI Bambuchess Chess Festival – Masters B IM NORM",
         "ciudad": "Villablanca (Huelva)",
         "fechaini": "26-12-2026",
@@ -1762,30 +1726,6 @@
         "lat": 37.3028005,
         "lon": -7.3423138,
         "link": "https://chess-results.com/tnr1458042.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub1800 //",
-        "ciudad": "Villablanca (Huelva)",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Samuel Lares, Jairo 32047100",
-        "ritmo": "30'+30\"",
-        "lat": 37.3028005,
-        "lon": -7.3423138,
-        "link": "https://chess-results.com/tnr1458045.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "VI Bambuchess Chess Festival – Open IRT Sub2400 //",
-        "ciudad": "Villablanca (Huelva)",
-        "fechaini": "26-12-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "Samuel Lares, Jairo 32047100",
-        "ritmo": "60'+30\"",
-        "lat": 37.3028005,
-        "lon": -7.3423138,
-        "link": "https://chess-results.com/tnr1458046.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -2239,8 +2179,8 @@
         "fechafin": "10-04-2027",
         "organizador": "Federacion Insular de Ajedrez de Tenerife",
         "ritmo": "90 min + 30 seg",
-        "lat": 28.4671447,
-        "lon": -16.2484482,
+        "lat": 28.4738096,
+        "lon": -16.3007092,
         "link": "https://chess-results.com/tnr1530447.aspx?lan=2"
     },
     {
@@ -2251,8 +2191,8 @@
         "fechafin": "10-04-2027",
         "organizador": "Federacion Insular de Ajedrez de Tenerife",
         "ritmo": "90 min + 30 seg",
-        "lat": 28.4671447,
-        "lon": -16.2484482,
+        "lat": 28.4738096,
+        "lon": -16.3007092,
         "link": "https://chess-results.com/tnr1530440.aspx?lan=2"
     },
     {
@@ -2266,42 +2206,6 @@
         "lat": 39.3260685,
         "lon": -4.8379791,
         "link": "https://chess-results.com/tnr1530246.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Martin Baro 2026",
-        "ciudad": "Valladolid",
-        "fechaini": "28-10-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "",
-        "ritmo": "",
-        "lat": 41.6200024,
-        "lon": -4.7259906,
-        "link": "https://chess-results.com/tnr1529332.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "Quintana 2026 L",
-        "ciudad": "Valladolid",
-        "fechaini": "28-10-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "",
-        "ritmo": "",
-        "lat": 41.6200024,
-        "lon": -4.7259906,
-        "link": "https://chess-results.com/tnr1529329.aspx?lan=2"
-    },
-    {
-        "origin": "chess-results",
-        "nombre": "SanJose L 2026",
-        "ciudad": "Valladolid",
-        "fechaini": "28-10-2026",
-        "fechafin": "28-12-2026",
-        "organizador": "",
-        "ritmo": "",
-        "lat": 41.6200024,
-        "lon": -4.7259906,
-        "link": "https://chess-results.com/tnr1529322.aspx?lan=2"
     },
     {
         "origin": "chess-results",
