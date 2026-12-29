@@ -1,7 +1,67 @@
 [
     {
         "origin": "info64",
-        "nombre": "Roquetas Chess Festival 2027 - XXXVIII International Open (511142)",
+        "nombre": "XII Torneo de Navidad Sub 12 Ateneo Obrero de Gijón",
+        "ciudad": "Gijon",
+        "fechaini": "29-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.5449422,
+        "lon": -5.66275,
+        "link": "https://info64.org/xii-torneo-de-navidad-sub-12-ateneo-obrero-de-gijon"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XIV Torneo de Ajedrez ACD Jeyma",
+        "ciudad": "Bolaños de Calatrava",
+        "fechaini": "10-01-2027",
+        "fechafin": "10-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.9062533,
+        "lon": -3.6629811,
+        "link": "https://info64.org/xiv-torneo-de-ajedrez-acd-jeyma"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XIX Torneo Club Ludo Promocion",
+        "ciudad": "A Coruña",
+        "fechaini": "29-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.3454621,
+        "lon": -8.4138519,
+        "link": "https://info64.org/xix-torneo-club-ludo-promocion"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XIX Torneo Club Ludo",
+        "ciudad": "A Coruña",
+        "fechaini": "29-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.3454621,
+        "lon": -8.4138519,
+        "link": "https://info64.org/xix-torneo-club-ludo"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Roquetas Chess Festival 2027 - VIII International Blitz The Eve of Magi (500132)",
+        "ciudad": "Roquetas de Mar",
+        "fechaini": "04-01-2027",
+        "fechafin": "05-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 36.7630203,
+        "lon": -2.6115886,
+        "link": "https://info64.org/roquetas-chess-festival-2027-viii-international-blitz-the-eve-of-magi-500132"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Roquetas Chess Festival 2027 _ XXXVIII International Open (511142)",
         "ciudad": "Hotel Bahía Serena, Roquetas de Mar, Almeria",
         "fechaini": "02-01-2027",
         "fechafin": "07-01-2027",
@@ -9,7 +69,43 @@
         "ritmo": "-",
         "lat": 36.7227077,
         "lon": -2.6273264,
-        "link": "https://info64.org/preinscritos-roquetas-chess-festival-2027-incluyes-open-internacional-y-open-sub2150"
+        "link": "https://info64.org/roquetas-chess-festival-2027-_-xxxviii-international-open-511142"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Roquetas Chess Festival 2027 - Open U2150",
+        "ciudad": "Hotel Bahía Serena, Roquetas de Mar, Almeria",
+        "fechaini": "03-01-2027",
+        "fechafin": "06-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 36.7227077,
+        "lon": -2.6273264,
+        "link": "https://info64.org/roquetas-chess-festival-2027-open-u2150"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XXIII Open de Ajedrez Rápido de Vegadeo",
+        "ciudad": "Vegadeo, Asturias",
+        "fechaini": "28-12-2026",
+        "fechafin": "29-12-2026",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.4154714,
+        "lon": -6.9992987,
+        "link": "https://info64.org/xxiii-open-de-ajedrez-rapido-de-vegadeo"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Torneo de Navidad Lillo",
+        "ciudad": "Lillo",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.7231443,
+        "lon": -3.304908,
+        "link": "https://info64.org/torneo-de-navidad-lillo"
     },
     {
         "origin": "info64",
@@ -166,18 +262,6 @@
         "lat": 40.9481192,
         "lon": -4.1172101,
         "link": "https://info64.org/ii-open-internacional-de-castilla-y-leon-sub-1700"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XXIII Open de Ajedrez Rápido de Vegadeo",
-        "ciudad": "Vegadeo, Asturias",
-        "fechaini": "28-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.4154714,
-        "lon": -6.9992987,
-        "link": "https://info64.org/xxiii-open-de-ajedrez-rapido-de-vegadeo"
     },
     {
         "origin": "info64",
@@ -529,30 +613,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XIX Torneo Club Ludo",
-        "ciudad": "A Coruña",
-        "fechaini": "29-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.3454621,
-        "lon": -8.4138519,
-        "link": "https://info64.org/xix-torneo-club-ludo"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XIX Torneo Club Ludo Promocion",
-        "ciudad": "A Coruña",
-        "fechaini": "29-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.3454621,
-        "lon": -8.4138519,
-        "link": "https://info64.org/xix-torneo-club-ludo-promocion"
-    },
-    {
-        "origin": "info64",
         "nombre": "I Torneo de Navidad de Daimiel - Sub12",
         "ciudad": "Daimiel",
         "fechaini": "03-01-2027",
@@ -613,18 +673,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XII Torneo de Navidad Sub 12 Ateneo Obrero de Gijón",
-        "ciudad": "Gijon",
-        "fechaini": "29-12-2026",
-        "fechafin": "29-12-2026",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.5449422,
-        "lon": -5.66275,
-        "link": "https://info64.org/xii-torneo-de-navidad-sub-12-ateneo-obrero-de-gijon"
-    },
-    {
-        "origin": "info64",
         "nombre": "IV Torneig open d'escacs blitz Vila de L'Olleria",
         "ciudad": "L'Olleria",
         "fechaini": "24-01-2027",
@@ -646,18 +694,6 @@
         "lat": 42.1896948,
         "lon": -8.6258199,
         "link": "https://info64.org/xi-torneo-de-nadal-xadrez-mos-sub-2400"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Torneo de Navidad Lillo",
-        "ciudad": "Lillo",
-        "fechaini": "02-01-2027",
-        "fechafin": "02-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.7231443,
-        "lon": -3.304908,
-        "link": "https://info64.org/torneo-de-navidad-lillo"
     },
     {
         "origin": "info64",
@@ -826,18 +862,6 @@
         "lat": 40.416782,
         "lon": -3.703507,
         "link": "https://info64.org/team/campeonato-de-liga-por-equipos-de-madrid-20262027-tercera"
-    },
-    {
-        "origin": "info64",
-        "nombre": "XIV Torneo de Ajedrez ACD Jeyma",
-        "ciudad": "Bolaños de Calatrava",
-        "fechaini": "10-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.9062533,
-        "lon": -3.6629811,
-        "link": "https://info64.org/xiv-torneo-de-ajedrez-acd-jeyma"
     },
     {
         "origin": "info64",
