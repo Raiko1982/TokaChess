@@ -151,8 +151,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "3 minutes for game with 2 seconds increment from move 1",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1575936.aspx?lan=2"
     },
     {
@@ -175,8 +175,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "60 min + 30 sec per move from the first move",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1575541.aspx?lan=2"
     },
     {
@@ -361,6 +361,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "XIX Memorial Pedro Lezcano Montalvo 2027",
+        "ciudad": "Pendiente - (Gran Canaria)",
+        "fechaini": "20-03-2027",
+        "fechafin": "28-03-2027",
+        "organizador": "Federación Insular de Ajedrez de Gran Canaria",
+        "ritmo": "90 min. + 30 seg. por movimiento",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1576629.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "I Open Internacional de Ajedrez La Manga",
         "ciudad": "La Manga",
         "fechaini": "19-03-2027",
@@ -526,6 +538,18 @@
         "lat": 39.3260685,
         "lon": -4.8379791,
         "link": "https://chess-results.com/tnr1557826.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Blitz Monteolivete - Enero 2027",
+        "ciudad": "Club Ajedrez Monteolivete - C/ Escultor José Capuz, 44 46006 Valencia",
+        "fechaini": "29-01-2027",
+        "fechafin": "29-01-2027",
+        "organizador": "Jaime Valmaña",
+        "ritmo": "5+3",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1576588.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -982,6 +1006,126 @@
         "lat": 28.3717505,
         "lon": -16.7106013,
         "link": "https://chess-results.com/tnr1572632.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Primera Autonomica Norte FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576605.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Primera Autonomica Sur FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576606.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Primera Provincial Alicante FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576614.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Primera Provincial Val Cast FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576610.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Primera Provincial Val Centro FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576612.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Primera Provincial Val Norte FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576611.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Primera Provincial Val Sur FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576613.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Segunda Autonomica Centro FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576608.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Segunda Autonomica Norte FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576607.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Segunda Autonomica Sur FACV 2027",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "03-04-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1576609.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1469,7 +1613,7 @@
         "ciudad": "Segovia",
         "fechaini": "30-12-2026",
         "fechafin": "30-12-2026",
-        "organizador": "Club Ajedrez UNED segovia",
+        "organizador": "Club Ajedrez UNED Segovia",
         "ritmo": "15 + 5",
         "lat": 40.9481192,
         "lon": -4.1172101,
@@ -1639,8 +1783,8 @@
         "fechafin": "30-12-2026",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "90 min + 30 sec per move from the first move",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1418723.aspx?lan=2"
     },
     {
