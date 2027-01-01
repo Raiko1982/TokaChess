@@ -163,8 +163,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "3 minutes for game with 2 seconds increment from move 1",
-        "lat": 38.3915493,
-        "lon": -0.5208521,
+        "lat": 38.3889426,
+        "lon": -0.5176876,
         "link": "https://chess-results.com/tnr1575936.aspx?lan=2"
     },
     {
@@ -175,8 +175,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7892629,
-        "lon": 0.1683655,
+        "lat": 38.7891991,
+        "lon": 0.1683179,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
@@ -187,8 +187,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "60 min + 30 sec per move from the first move",
-        "lat": 38.3915493,
-        "lon": -0.5208521,
+        "lat": 38.3889426,
+        "lon": -0.5176876,
         "link": "https://chess-results.com/tnr1575541.aspx?lan=2"
     },
     {
@@ -1153,6 +1153,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "Segunda Provincial 8T Alicante 2 FACV",
+        "ciudad": "Comunidad Valenciana",
+        "fechaini": "09-01-2027",
+        "fechafin": "13-03-2027",
+        "organizador": "Federació d` Escacs de la Comunitat Valenciana",
+        "ritmo": "90 min + 30 s desde la jugada 1",
+        "lat": 39.6819591,
+        "lon": -0.7654406,
+        "link": "https://chess-results.com/tnr1577420.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "XIV Olimpiada Interescolar de Ajedrez 2027Diputaci",
         "ciudad": "Palacio de Congreso y Exposiciones. Avenida Alcalde Luis Uruñuela; 1. SEVILLA",
         "fechaini": "09-01-2027",
@@ -1429,6 +1441,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "Campionat de Mallorca Sub 18 2027",
+        "ciudad": "Binissalem",
+        "fechaini": "02-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "Nadal Bestard, Sebastia",
+        "ritmo": "90'+30''",
+        "lat": 39.6889279,
+        "lon": 2.8420532,
+        "link": "https://chess-results.com/tnr1577552.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "Campionat de Menorca - Femeni- 2027",
         "ciudad": "",
         "fechaini": "02-01-2027",
@@ -1498,6 +1522,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1575572.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "II Torneo de Navidad Club de Ajedrez Conil",
+        "ciudad": "Conil de la Frontera",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club de Ajedrez Conil",
+        "ritmo": "5+3",
+        "lat": 36.277054,
+        "lon": -6.0881874,
+        "link": "https://chess-results.com/tnr1577518.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1645,7 +1681,7 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "VI Torneo Reyes Atalaya-Ateneo S16",
+        "nombre": "VI Torneo Reyes Atalaya-Ateneo Open",
         "ciudad": "",
         "fechaini": "02-01-2027",
         "fechafin": "02-01-2027",
@@ -1654,6 +1690,30 @@
         "lat": 39.3260685,
         "lon": -4.8379791,
         "link": "https://chess-results.com/tnr1571866.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "XV Torneig de Reis Escolar",
+        "ciudad": "Inca",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Cedrcle d'Escacs Inca",
+        "ritmo": "",
+        "lat": 39.7211448,
+        "lon": 2.9111493,
+        "link": "https://chess-results.com/tnr1577386.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "XV Torneig de Reis Obert",
+        "ciudad": "Inca",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Cercle d'Escacs Inca",
+        "ritmo": "",
+        "lat": 39.7211448,
+        "lon": 2.9111493,
+        "link": "https://chess-results.com/tnr1577381.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1678,6 +1738,18 @@
         "lat": 39.3260685,
         "lon": -4.8379791,
         "link": "https://chess-results.com/tnr1575274.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "I Torneo de Rápidas de enero La Zubia 2027",
+        "ciudad": "La Zubia",
+        "fechaini": "01-01-2027",
+        "fechafin": "01-01-2027",
+        "organizador": "C. A. Villa de La Zubia",
+        "ritmo": "5'+2''",
+        "lat": 37.1206862,
+        "lon": -3.5850833,
+        "link": "https://chess-results.com/tnr1577500.aspx?lan=2"
     },
     {
         "origin": "chess-results",
