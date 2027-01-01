@@ -937,39 +937,27 @@
     },
     {
         "origin": "info64",
-        "nombre": "Roquetas Chess Festival 2027 _ XXXVIII International Open (511142)",
-        "ciudad": "Hotel Bahía Serena, Roquetas de Mar, Almeria",
+        "nombre": "TORNEO DE REYES SANTOMERA 2027, ABSOLUTO",
+        "ciudad": "Santomera, Murcia",
         "fechaini": "02-01-2027",
-        "fechafin": "07-01-2027",
+        "fechafin": "02-01-2027",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 36.7227077,
-        "lon": -2.6273264,
-        "link": "https://info64.org/roquetas-chess-festival-2027-_-xxxviii-international-open-511142"
+        "lat": 38.0816732,
+        "lon": -1.0588684,
+        "link": "https://info64.org/torneo-de-reyes-santomera-2027-absoluto"
     },
     {
         "origin": "info64",
-        "nombre": "IV TORNEO DE AÑO NUEVO SUB-1800 CIUDAD DE MUTXAMEL",
-        "ciudad": "Mutxamel",
+        "nombre": "TORNEO DE REYES SANTOMERA 2027, SUB12",
+        "ciudad": "Santomera, Murcia",
         "fechaini": "02-01-2027",
-        "fechafin": "03-01-2027",
+        "fechafin": "02-01-2027",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 38.4136518,
-        "lon": -0.444471,
-        "link": "https://info64.org/iv-torneo-de-ano-nuevo-sub-1800-ciudad-de-mutxamel"
-    },
-    {
-        "origin": "info64",
-        "nombre": "VIII TORNEO INVIERNO C A ALICANTE",
-        "ciudad": "Alicante",
-        "fechaini": "02-01-2027",
-        "fechafin": "04-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.3436365,
-        "lon": -0.4881708,
-        "link": "https://info64.org/viii-torneo-invierno-c-a-alicante"
+        "lat": 38.0816732,
+        "lon": -1.0588684,
+        "link": "https://info64.org/torneo-de-reyes-santomera-2027-sub12"
     },
     {
         "origin": "info64",
@@ -981,19 +969,7 @@
         "ritmo": "-",
         "lat": 39.7231443,
         "lon": -3.304908,
-        "link": "https://info64.org/torneo-de-navidad-lillo"
-    },
-    {
-        "origin": "info64",
-        "nombre": "TORNEO DE REYES SANTOMERA 2027, ABSOLUTO",
-        "ciudad": "Santomera, Murcia",
-        "fechaini": "02-01-2027",
-        "fechafin": "02-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 38.0816732,
-        "lon": -1.0588684,
-        "link": "https://info64.org/torneo-de-reyes-santomera-2027-absoluto"
+        "link": "https://info64.org/torneo-de-navidad-lillo-1"
     },
     {
         "origin": "info64",
@@ -1021,15 +997,75 @@
     },
     {
         "origin": "info64",
-        "nombre": "TORNEO DE REYES SANTOMERA 2027, SUB12",
-        "ciudad": "Santomera, Murcia",
+        "nombre": "Cto. Navarro de Superveteranos",
+        "ciudad": "A.D. San Juan",
         "fechaini": "02-01-2027",
-        "fechafin": "02-01-2027",
+        "fechafin": "10-01-2027",
         "organizador": "-",
         "ritmo": "-",
-        "lat": 38.0816732,
-        "lon": -1.0588684,
-        "link": "https://info64.org/torneo-de-reyes-santomera-2027-sub12"
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/cto-navarro-de-superveteranos"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Cto. Navarro de Veteranas y Superveteranas",
+        "ciudad": "A.D. San Juan",
+        "fechaini": "02-01-2027",
+        "fechafin": "10-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://info64.org/cto-navarro-de-veteranas-y-superveteranas"
+    },
+    {
+        "origin": "info64",
+        "nombre": "IV TORNEO DE AÑO NUEVO SUB-1800 CIUDAD DE MUTXAMEL",
+        "ciudad": "Mutxamel",
+        "fechaini": "02-01-2027",
+        "fechafin": "03-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.4136518,
+        "lon": -0.444471,
+        "link": "https://info64.org/iv-torneo-de-ano-nuevo-sub-1800-ciudad-de-mutxamel"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VIII TORNEO INVIERNO C A ALICANTE",
+        "ciudad": "Alicante",
+        "fechaini": "02-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 38.3436365,
+        "lon": -0.4881708,
+        "link": "https://info64.org/viii-torneo-invierno-c-a-alicante"
+    },
+    {
+        "origin": "info64",
+        "nombre": "TORNEO DE REYES FEDERACIÓN ALAVESA DE 2027",
+        "ciudad": "Vitoria",
+        "fechaini": "02-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 42.8505845,
+        "lon": -2.66145,
+        "link": "https://info64.org/torneo-de-reyes-federacion-alavesa-de-2027"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Roquetas Chess Festival 2027 _ XXXVIII International Open (511142)",
+        "ciudad": "Hotel Bahía Serena, Roquetas de Mar, Almeria",
+        "fechaini": "02-01-2027",
+        "fechafin": "07-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 36.7227077,
+        "lon": -2.6273264,
+        "link": "https://info64.org/roquetas-chess-festival-2027-_-xxxviii-international-open-511142"
     },
     {
         "origin": "info64",
@@ -1057,18 +1093,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "Cto. Navarro de Veteranas y Superveteranas",
-        "ciudad": "A.D. San Juan",
-        "fechaini": "02-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/cto-navarro-de-veteranas-y-superveteranas"
-    },
-    {
-        "origin": "info64",
         "nombre": "III Torneo Blitz de las Croquetas “Victor Aviles”",
         "ciudad": "Collado Villalba",
         "fechaini": "02-01-2027",
@@ -1078,30 +1102,6 @@
         "lat": 40.6483467,
         "lon": -3.9819765,
         "link": "https://info64.org/iii-torneo-blitz-de-las-croquetas-victor-aviles"
-    },
-    {
-        "origin": "info64",
-        "nombre": "Cto. Navarro de Superveteranos",
-        "ciudad": "A.D. San Juan",
-        "fechaini": "02-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.4167,
-        "lon": -3.7033,
-        "link": "https://info64.org/cto-navarro-de-superveteranos"
-    },
-    {
-        "origin": "info64",
-        "nombre": "TORNEO DE REYES FEDERACIÓN ALAVESA DE 2027",
-        "ciudad": "Vitoria",
-        "fechaini": "02-01-2027",
-        "fechafin": "04-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 42.8505845,
-        "lon": -2.66145,
-        "link": "https://info64.org/torneo-de-reyes-federacion-alavesa-de-2027"
     },
     {
         "origin": "chess-results",
@@ -1369,6 +1369,18 @@
     },
     {
         "origin": "info64",
+        "nombre": "V Open de Rapidas de Navidad Diagonal Alcorcon",
+        "ciudad": "Alcorcon",
+        "fechaini": "03-01-2027",
+        "fechafin": "03-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 40.3492998,
+        "lon": -3.8284295,
+        "link": "https://info64.org/v-open-de-rapidas-de-navidad-diagonal-alcorcon"
+    },
+    {
+        "origin": "info64",
         "nombre": "Roquetas Chess Festival 2027 - XIV Internacional Open U2150 (500131)",
         "ciudad": "Hotel Bahía Serena, Roquetas de Mar, Almeria",
         "fechaini": "03-01-2027",
@@ -1381,6 +1393,18 @@
     },
     {
         "origin": "info64",
+        "nombre": "IV Torneo de Navidad Villa de Grado 2026",
+        "ciudad": "Grado",
+        "fechaini": "03-01-2027",
+        "fechafin": "03-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 43.2980596,
+        "lon": -6.1471901,
+        "link": "https://info64.org/iv-torneo-de-navidad-villa-de-grado-2026"
+    },
+    {
+        "origin": "info64",
         "nombre": "XIX Memorial Daniel de la Iglesia",
         "ciudad": "Madrid",
         "fechaini": "03-01-2027",
@@ -1390,18 +1414,6 @@
         "lat": 40.416782,
         "lon": -3.703507,
         "link": "https://info64.org/xix-memorial-daniel-de-la-iglesia"
-    },
-    {
-        "origin": "info64",
-        "nombre": "V Open de Rapidas de Navidad Diagonal Alcorcon",
-        "ciudad": "Alcorcon",
-        "fechaini": "03-01-2027",
-        "fechafin": "03-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 40.3492998,
-        "lon": -3.8284295,
-        "link": "https://info64.org/v-open-de-rapidas-de-navidad-diagonal-alcorcon"
     },
     {
         "origin": "info64",
@@ -1426,18 +1438,6 @@
         "lat": 39.072196,
         "lon": -3.6143611,
         "link": "https://info64.org/i-torneo-de-navidad-de-daimiel-sub12"
-    },
-    {
-        "origin": "info64",
-        "nombre": "IV Torneo de Navidad Villa de Grado 2026",
-        "ciudad": "Grado",
-        "fechaini": "03-01-2027",
-        "fechafin": "03-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 43.2980596,
-        "lon": -6.1471901,
-        "link": "https://info64.org/iv-torneo-de-navidad-villa-de-grado-2026"
     },
     {
         "origin": "chess-results",
@@ -1597,6 +1597,30 @@
     },
     {
         "origin": "info64",
+        "nombre": "IV Torneig Jove d´escacs Trofeu Motilla Alzira",
+        "ciudad": "Alzira",
+        "fechaini": "04-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.151212,
+        "lon": -0.4346556,
+        "link": "https://info64.org/iv-torneig-jove-d-escacs-trofeu-motilla-alzira"
+    },
+    {
+        "origin": "info64",
+        "nombre": "VI TORNEIG ESCACS INFANTIL MIRAQUEBE",
+        "ciudad": "Almussafes",
+        "fechaini": "04-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.2924334,
+        "lon": -0.4138577,
+        "link": "https://info64.org/vi-torneig-escacs-infantil-miraquebe"
+    },
+    {
+        "origin": "info64",
         "nombre": "Roquetas Chess Festival 2027 - VIII International Blitz The Eve of Magi (500132)",
         "ciudad": "Roquetas de Mar",
         "fechaini": "04-01-2027",
@@ -1618,18 +1642,6 @@
         "lat": 41.6915847,
         "lon": -0.9101268,
         "link": "https://info64.org/iii-torneo-entre-reyes"
-    },
-    {
-        "origin": "info64",
-        "nombre": "VI TORNEIG ESCACS INFANTIL MIRAQUEBE",
-        "ciudad": "Almussafes",
-        "fechaini": "04-01-2027",
-        "fechafin": "04-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 39.2924334,
-        "lon": -0.4138577,
-        "link": "https://info64.org/vi-torneig-escacs-infantil-miraquebe"
     },
     {
         "origin": "chess-results",
@@ -1681,18 +1693,6 @@
     },
     {
         "origin": "info64",
-        "nombre": "XII Torneo Cidiano de Sotopalacios",
-        "ciudad": "Sotopalacios",
-        "fechaini": "08-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 42.4332631,
-        "lon": -3.681001,
-        "link": "https://info64.org/xii-torneo-cidiano-de-sotopalacios"
-    },
-    {
-        "origin": "info64",
         "nombre": "52 Abierto Internacional Ciudad de Sevilla 2027. In memoriam Ricardo Montecatine",
         "ciudad": "Sevilla",
         "fechaini": "08-01-2027",
@@ -1702,6 +1702,18 @@
         "lat": 37.3886303,
         "lon": -5.9953403,
         "link": "https://info64.org/52-abierto-internacional-ciudad-de-sevilla-2027"
+    },
+    {
+        "origin": "info64",
+        "nombre": "XII Torneo Cidiano de Sotopalacios",
+        "ciudad": "Sotopalacios",
+        "fechaini": "08-01-2027",
+        "fechafin": "10-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 42.4332631,
+        "lon": -3.681001,
+        "link": "https://info64.org/xii-torneo-cidiano-de-sotopalacios"
     },
     {
         "origin": "info64",
@@ -1765,6 +1777,18 @@
     },
     {
         "origin": "info64",
+        "nombre": "III Torneo Internacional Femenino Diputación de Sevilla 2027",
+        "ciudad": "Sevilla",
+        "fechaini": "09-01-2027",
+        "fechafin": "10-01-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 37.3886303,
+        "lon": -5.9953403,
+        "link": "https://info64.org/iii-torneo-internacional-femenino-diputacion-de-sevilla-2027"
+    },
+    {
+        "origin": "info64",
         "nombre": "IV Torneo Ano Nuevo CDA Lapuerta Sub 1800",
         "ciudad": "Cartagena",
         "fechaini": "09-01-2027",
@@ -1786,18 +1810,6 @@
         "lat": 42.1896948,
         "lon": -8.6258199,
         "link": "https://info64.org/xi-torneo-de-nadal-xadrez-mos-sub-1800"
-    },
-    {
-        "origin": "info64",
-        "nombre": "III Torneo Internacional Femenino Diputación de Sevilla 2027",
-        "ciudad": "Sevilla",
-        "fechaini": "09-01-2027",
-        "fechafin": "10-01-2027",
-        "organizador": "-",
-        "ritmo": "-",
-        "lat": 37.3886303,
-        "lon": -5.9953403,
-        "link": "https://info64.org/iii-torneo-internacional-femenino-diputacion-de-sevilla-2027"
     },
     {
         "origin": "info64",
@@ -2233,6 +2245,30 @@
     },
     {
         "origin": "info64",
+        "nombre": "Campeonato de Extremadura Por Equipos Ritmo Clasico 1D",
+        "ciudad": "Extremadura",
+        "fechaini": "16-01-2027",
+        "fechafin": "06-03-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.1748426,
+        "lon": -6.1529891,
+        "link": "https://info64.org/team/campeonato-de-extremadura-por-equipos-ritmo-clasico-1d"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Campeonato de Extremadura Por Equipos Ritmo Clasico DH",
+        "ciudad": "Extremadura",
+        "fechaini": "16-01-2027",
+        "fechafin": "06-03-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.1748426,
+        "lon": -6.1529891,
+        "link": "https://info64.org/team/campeonato-de-extremadura-por-equipos-ritmo-clasico-dh"
+    },
+    {
+        "origin": "info64",
         "nombre": "XV Torneo Campus Universitario de Pontevedra - Memorial Ramon Escudeiro Tilve",
         "ciudad": "Pontevedra",
         "fechaini": "16-01-2027",
@@ -2602,6 +2638,42 @@
         "lat": 42.4661196,
         "lon": -2.4396676,
         "link": "https://info64.org/ii-open-internacional-de-ajedrez-ciudad-de-logrono-soloriojacom"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Campeonato de Extremadura Por Equipos Ritmo Clasico 2D Grupo 3",
+        "ciudad": "Extremadura",
+        "fechaini": "23-01-2027",
+        "fechafin": "06-03-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.1748426,
+        "lon": -6.1529891,
+        "link": "https://info64.org/team/campeonato-de-extremadura-por-equipos-ritmo-clasico-2d-grupo-3"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Campeonato de Extremadura Por Equipos Ritmo Clasico 2D Grupo 2",
+        "ciudad": "Extremadura",
+        "fechaini": "23-01-2027",
+        "fechafin": "06-03-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.1748426,
+        "lon": -6.1529891,
+        "link": "https://info64.org/team/campeonato-de-extremadura-por-equipos-ritmo-clasico-2d-grupo-2"
+    },
+    {
+        "origin": "info64",
+        "nombre": "Campeonato de Extremadura Por Equipos Ritmo Clasico 2D Grupo 1",
+        "ciudad": "Extremadura",
+        "fechaini": "23-01-2027",
+        "fechafin": "06-03-2027",
+        "organizador": "-",
+        "ritmo": "-",
+        "lat": 39.1748426,
+        "lon": -6.1529891,
+        "link": "https://info64.org/team/campeonato-de-extremadura-por-equipos-ritmo-clasico-2d-grupo-1"
     },
     {
         "origin": "chess-results",
