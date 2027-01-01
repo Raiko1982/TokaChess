@@ -163,8 +163,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "3 minutes for game with 2 seconds increment from move 1",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1575936.aspx?lan=2"
     },
     {
@@ -175,8 +175,8 @@
         "fechafin": "29-05-2027",
         "organizador": "Club d'Escacs Xàbia",
         "ritmo": "5 minuts per jugador + 3 segons d’increment per jugada",
-        "lat": 38.7891991,
-        "lon": 0.1683179,
+        "lat": 38.7892629,
+        "lon": 0.1683655,
         "link": "https://chess-results.com/tnr1462497.aspx?lan=2"
     },
     {
@@ -187,8 +187,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "60 min + 30 sec per move from the first move",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1575541.aspx?lan=2"
     },
     {
@@ -1237,6 +1237,30 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "VI Torneo de Navidad de Medina de Rioseco 2027 Abs",
+        "ciudad": "Medina de Rioseco, Valladolid",
+        "fechaini": "04-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "Ayuntamiento de Medina de Rioseco",
+        "ritmo": "10 minutos + 5 segundos de incremento por jugada",
+        "lat": 41.8836792,
+        "lon": -5.0433596,
+        "link": "https://chess-results.com/tnr1577294.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "VI Torneo de Navidad de Medina de Rioseco 2027 Inf",
+        "ciudad": "Medina de Rioseco, Valladolid",
+        "fechaini": "04-01-2027",
+        "fechafin": "04-01-2027",
+        "organizador": "Ayuntamiento de Medina de Rioseco",
+        "ritmo": "10 minutos + 5 segundos de incremento por jugada",
+        "lat": 41.8836792,
+        "lon": -5.0433596,
+        "link": "https://chess-results.com/tnr1577293.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "7º Abierto Internacional \"CIUDAD de ARAHAL\" - Memo",
         "ciudad": "CENTRO EDUCACIÓN PERMANENTE EL ARACHE. C/ Doctor Gamero Nº139 - 41600 Arahal",
         "fechaini": "03-01-2027",
@@ -1298,7 +1322,7 @@
     {
         "origin": "chess-results",
         "nombre": "IV TORNEO DE REYES CIUDAD DE HUÉSCAR 2027",
-        "ciudad": "La Almazara, Av.Andalucía 57, frante al CICOS) Huéscar, Granada",
+        "ciudad": "Recinto Ferial-La Almazara, Av.Andalucía 57, frante al CICOS) Huéscar, Granada",
         "fechaini": "03-01-2027",
         "fechafin": "03-01-2027",
         "organizador": "Excmo.Ayuntamiento de Huéscar",
@@ -1342,6 +1366,18 @@
         "lat": 40.4167,
         "lon": -3.7033,
         "link": "https://chess-results.com/tnr1556680.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "TORNEO SOCIAL HELIOS",
+        "ciudad": "C.N. HELIOS",
+        "fechaini": "03-01-2027",
+        "fechafin": "03-01-2027",
+        "organizador": "",
+        "ritmo": "5 + 3",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1577253.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1525,6 +1561,42 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "Torneo de Reyes 2027",
+        "ciudad": "Club Ajedrez Coín",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club Ajedrez Coín",
+        "ritmo": "10 minutos a finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1577358.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Torneo de Reyes 2027",
+        "ciudad": "Club Ajedrez Coín",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club Ajedrez Coín",
+        "ritmo": "10 minutos a finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1577360.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Torneo de Reyes 2027 Papis y Mamis",
+        "ciudad": "Club Ajedrez Coín",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club Ajedrez Coín",
+        "ritmo": "10 minutos a finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1577357.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "TORNEO DE REYES FEDERACIÓN ALAVESA DE 2027",
         "ciudad": "Vitoria",
         "fechaini": "02-01-2027",
@@ -1534,6 +1606,18 @@
         "lat": 42.8505845,
         "lon": -2.66145,
         "link": "https://chess-results.com/tnr1522613.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "Torneo Navideño Club de Ajedrez La Aldea 2026-2027",
+        "ciudad": "Centro de la Tercera Edad, Calle Real 33, La Aldea de San Nicolás",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club de Ajedrez La Aldea",
+        "ritmo": "10 minutos por jugador",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1577245.aspx?lan=2"
     },
     {
         "origin": "chess-results",
