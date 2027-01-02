@@ -163,8 +163,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "3 minutes for game with 2 seconds increment from move 1",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1575936.aspx?lan=2"
     },
     {
@@ -187,8 +187,8 @@
         "fechafin": "30-05-2027",
         "organizador": "Club de Ajedrez Dama Negra",
         "ritmo": "60 min + 30 sec per move from the first move",
-        "lat": 38.3889426,
-        "lon": -0.5176876,
+        "lat": 38.3915493,
+        "lon": -0.5208521,
         "link": "https://chess-results.com/tnr1575541.aspx?lan=2"
     },
     {
@@ -1657,6 +1657,18 @@
     },
     {
         "origin": "chess-results",
+        "nombre": "Torneo de Reyes 2027 sin elo",
+        "ciudad": "Club Ajedrez Coín",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "Club Ajedrez Coín",
+        "ritmo": "10 minutos a finish",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1577762.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
         "nombre": "TORNEO DE REYES FEDERACIÓN ALAVESA DE 2027",
         "ciudad": "Vitoria",
         "fechaini": "02-01-2027",
@@ -1681,7 +1693,7 @@
     },
     {
         "origin": "chess-results",
-        "nombre": "V OPEN  ACTIVO  DE REYES  BERAUN BERA 2027  (¡¡¡ Ú",
+        "nombre": "V OPEN  ACTIVO  DE REYES  BERAUN BERA 2027",
         "ciudad": "ERRENTERIA",
         "fechaini": "02-01-2027",
         "fechafin": "02-01-2027",
@@ -1690,6 +1702,18 @@
         "lat": 43.3125271,
         "lon": -1.8986133,
         "link": "https://chess-results.com/tnr1497846.aspx?lan=2"
+    },
+    {
+        "origin": "chess-results",
+        "nombre": "V Torneo Infantil de Reyes AD. Ajedrez Mostoles",
+        "ciudad": "c/ Pintor Velazquez, 15, posterior, Mostoles (MADRID)",
+        "fechaini": "02-01-2027",
+        "fechafin": "02-01-2027",
+        "organizador": "AD. Ajedrez Mostoles",
+        "ritmo": "10min + 2\" jugada",
+        "lat": 40.4167,
+        "lon": -3.7033,
+        "link": "https://chess-results.com/tnr1577815.aspx?lan=2"
     },
     {
         "origin": "chess-results",
@@ -1710,7 +1734,7 @@
         "fechaini": "02-01-2027",
         "fechafin": "02-01-2027",
         "organizador": "Diego",
-        "ritmo": "10'+2",
+        "ritmo": "10+2",
         "lat": 39.3260685,
         "lon": -4.8379791,
         "link": "https://chess-results.com/tnr1571866.aspx?lan=2"
@@ -1734,7 +1758,7 @@
         "fechaini": "02-01-2027",
         "fechafin": "02-01-2027",
         "organizador": "Cercle d'Escacs Inca",
-        "ritmo": "",
+        "ritmo": "5 m + 3 s Bronstein",
         "lat": 39.7211448,
         "lon": 2.9111493,
         "link": "https://chess-results.com/tnr1577381.aspx?lan=2"
@@ -2203,8 +2227,8 @@
         "fechafin": "10-04-2027",
         "organizador": "Federación Insular de Ajedrez de Tenerife",
         "ritmo": "90 minutos + 30 segundos de incremento por jugada",
-        "lat": 28.4671447,
-        "lon": -16.2484482,
+        "lat": 28.4738096,
+        "lon": -16.3007092,
         "link": "https://chess-results.com/tnr1530441.aspx?lan=2"
     },
     {
